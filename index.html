@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#9A3B2E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="سیر مطالعاتی">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
+<title>سیر مطالعاتی ادبیات انگلیس</title>
+<meta name="description" content="کتابخانه‌ی شخصی سیر مطالعاتی ادبیات جهان، دوره به دوره و نویسنده به نویسنده">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Markazi+Text:wght@500..700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+<style>
+:root{
+  --paper:#F1F2EF; --surface:#FFFFFF; --soft:#F3F4F1; --sunken:#E5E8E3;
+  --ink:#151A19; --ink-2:#48524F; --muted:#7A8380; --line:#E0E3DE; --line-2:#C8CEC6;
+  --on-img:#FFFFFF;
+  --accent:#9A3B2E; --accent-ink:#FFFFFF; --accent-soft:color-mix(in srgb,var(--accent) 11%,var(--surface));
+  --done:#2F7A4F; --done-soft:#E4F1E9; --warn:#93600B; --warn-soft:#FAF0DC; --bad:#B23B3B;
+  --pa0:#2D4A8A; --pa1:#9A3B2E; --pa2:#9C6A12; --pa3:#3C5E4D; --pa4:#1D6A74; --pa5:#B8491F;
+  --shadow:0 1px 2px rgba(20,28,26,.05),0 10px 30px rgba(20,28,26,.08);
+  --shadow-lg:0 2px 6px rgba(20,28,26,.06),0 24px 60px rgba(20,28,26,.14);
+  --f:"Vazirmatn",Tahoma,"Segoe UI",sans-serif;
+  --fd:"Markazi Text","Vazirmatn",serif;
+  --fl:"Cormorant Garamond",Georgia,serif;
+  --dock-h:0px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --paper:#0F1413; --surface:#171D1C; --soft:#1D2422; --sunken:#0B0F0E;
+  --ink:#ECEFEA; --ink-2:#B8C1BC; --muted:#8C9792; --line:#283130; --line-2:#38433F;
+  --done:#5CC384; --done-soft:#17301F; --warn:#E3AA4A; --warn-soft:#352914; --bad:#EE7A7A;
+  --pa0:#8FA8E8; --pa1:#E58F7F; --pa2:#E2B25A; --pa3:#8DBEA3; --pa4:#6CC3CD; --pa5:#F0915F; --accent-ink:#111;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 10px 30px rgba(0,0,0,.35); --shadow-lg:0 24px 60px rgba(0,0,0,.5);}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --paper:#0F1413; --surface:#171D1C; --soft:#1D2422; --sunken:#0B0F0E;
+  --ink:#ECEFEA; --ink-2:#B8C1BC; --muted:#8C9792; --line:#283130; --line-2:#38433F;
+  --done:#5CC384; --done-soft:#17301F; --warn:#E3AA4A; --warn-soft:#352914; --bad:#EE7A7A;
+  --pa0:#8FA8E8; --pa1:#E58F7F; --pa2:#E2B25A; --pa3:#8DBEA3; --pa4:#6CC3CD; --pa5:#F0915F; --accent-ink:#111;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 10px 30px rgba(0,0,0,.35); --shadow-lg:0 24px 60px rgba(0,0,0,.5);}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:15.5px;line-height:1.85;direction:rtl;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{line-height:1.3;text-wrap:balance}
+img{max-width:100%;display:block}
+.latin{font-family:var(--fl);font-style:italic;direction:ltr;unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)} .ink2{color:var(--ink-2)} .small{font-size:13.5px} .xs{font-size:12px}
+.wrap{max-width:900px;margin:0 auto;padding-inline:16px}
+@media(min-width:720px){.wrap{padding-inline:28px}}
+.disp{font-family:var(--fd);font-weight:700;letter-spacing:0}
+main{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+
+/* ===== top bar (floats over hero) ===== */
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;height:0}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}
+.mark{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:999px;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);font-weight:800;font-size:14px;color:var(--ink)}
+.mark svg{width:20px;height:20px;color:var(--accent)}
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink-2);border:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.sync i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.sync[data-s="db"] i{background:var(--done)} .sync[data-s="local"] i{background:var(--warn)}
+
+/* ===== dock ===== */
+.dock{position:fixed;z-index:40;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:4px;padding:6px;border-radius:22px;background:color-mix(in srgb,var(--surface) 86%,transparent);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid color-mix(in srgb,var(--line) 80%,transparent);box-shadow:var(--shadow-lg)}
+.dock button{border:0;background:none;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:16px;color:var(--ink-2);font-weight:700;font-size:14px;transition:background .2s,color .2s}
+.dock button svg{width:21px;height:21px;flex:none}
+.dock button[aria-current="page"]{background:var(--accent);color:var(--accent-ink)}
+@media(max-width:420px){.dock button{padding:9px 13px;font-size:13px;gap:6px}}
+:root{--dock-h:76px}
+
+/* ===== hero ===== */
+.hero{position:relative;min-height:min(62vh,520px);display:flex;align-items:flex-end;color:var(--on-img);overflow:hidden;isolation:isolate;background:var(--accent)}
+.hero .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero .pat{position:absolute;inset:0;z-index:-2;opacity:.18;background-image:radial-gradient(circle at 20% 20%,rgba(255,255,255,.9) 0 1px,transparent 1.5px);background-size:22px 22px}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,10,10,.86) 0%,rgba(8,10,10,.55) 42%,rgba(8,10,10,.12) 75%,rgba(8,10,10,.25) 100%)}
+.hero .wrap{width:100%;padding-block:90px 70px}
+.hero .lib{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;padding:5px 12px 5px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.hero .lib svg{width:16px;height:16px}
+.hero .eb{display:block;margin-top:16px;font-size:13px;font-weight:600;opacity:.85}
+.hero h1{font-family:var(--fd);font-weight:700;font-size:clamp(40px,8vw,68px);line-height:1.08;margin-top:2px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .yrs{font-size:14px;opacity:.85;margin-top:6px}
+.hero .lead{max-width:52ch;font-size:16px;margin-top:10px;opacity:.95}
+.hero .cred{position:absolute;bottom:10px;inset-inline-start:16px;font-size:10.5px;opacity:.7;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero .cred a{color:inherit}
+.lift{margin-top:-46px;position:relative;z-index:2}
+
+/* ===== common ===== */
+.sec{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.sec-h h2{font-family:var(--fd);font-weight:700;font-size:28px}
+.sec-h p{color:var(--muted);font-size:13.5px}
+.label{font-size:12.5px;color:var(--muted);font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);padding:9px 16px;border-radius:13px;font-weight:700;font-size:14.5px;line-height:1.3;white-space:nowrap}
+.btn:hover{border-color:var(--ink-2)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.big{padding:13px 22px;font-size:16px;border-radius:15px}
+.btn.wide{width:100%}
+.btn.link{border:0;background:none;padding:4px 2px;color:var(--accent)}
+.btn.link:hover{text-decoration:underline}
+.btn.quiet{border-color:transparent;background:var(--soft);color:var(--ink-2)}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
+.btn.sm{padding:5px 11px;font-size:13px;border-radius:10px}
+.btn svg{width:17px;height:17px;flex:none}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;line-height:1.6;padding:1px 9px;border-radius:999px;white-space:nowrap}
+.pill svg{width:12px;height:12px}
+.pill.sug{background:var(--accent-soft);color:var(--accent)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill.done{background:var(--done-soft);color:var(--done)}
+.pill.reading{background:var(--ink);color:var(--paper)}
+.pill.plain{background:var(--sunken);color:var(--ink-2)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line-2);background:var(--surface);border-radius:999px;padding:5px 13px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.seg{display:inline-flex;background:var(--sunken);border-radius:13px;padding:3px;gap:2px}
+.seg button{border:0;background:none;padding:6px 14px;border-radius:10px;font-weight:700;font-size:13.5px;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.empty{padding:20px;border:1px dashed var(--line-2);border-radius:16px;color:var(--muted);text-align:center;font-size:14px}
+.av{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:var(--sunken);flex:none;display:grid;place-items:center;font-family:var(--fd);font-weight:700;font-size:20px;color:var(--accent);border:2px solid var(--surface)}
+.av.lg{width:72px;height:72px;font-size:30px}
+.av.xl{width:120px;height:120px;font-size:46px}
+.av.sm{width:30px;height:30px;font-size:14px;border-width:2px}
+.bar{height:8px;border-radius:99px;background:var(--sunken);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.facts{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:13.5px;color:var(--ink-2)}
+.facts b{color:var(--ink)}
+
+/* ===== today ===== */
+.now{background:var(--surface);border-radius:24px;box-shadow:var(--shadow-lg);padding:20px;display:grid;gap:14px;border:1px solid var(--line)}
+.now .k{font-size:12.5px;font-weight:800;color:var(--accent)}
+.now .head{display:flex;gap:14px;align-items:center}
+.now h2{font-family:var(--fd);font-weight:700;font-size:32px;line-height:1.15}
+.now .by{color:var(--ink-2);font-size:14px}
+.list{display:grid;border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden}
+.row{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row:hover{background:var(--soft)}
+.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.row .t{font-weight:800;font-size:15.5px;line-height:1.5}
+.row .m{font-size:12.5px;color:var(--muted)}
+.row .h{font-size:13.5px;color:var(--ink-2);line-height:1.65;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .end{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.chev{color:var(--muted);width:18px;height:18px;flex:none}
+.cta{display:grid;gap:10px;padding:20px;border-radius:22px;background:linear-gradient(135deg,var(--accent-soft),var(--surface));border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
+.cta h3{font-family:var(--fd);font-weight:700;font-size:24px}
+.fold{border-top:1px solid var(--line)}
+.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;font-weight:800;font-size:15px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary .chev{transition:transform .15s}
+.fold[open]>summary .chev{transform:rotate(-90deg)}
+.fold>summary span.c{font-weight:500;color:var(--muted);font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.fold .in{padding-bottom:14px;display:grid;gap:12px}
+
+/* ===== path / timeline ===== */
+.ph{padding-top:76px}
+.ph h1{font-family:var(--fd);font-weight:700;font-size:clamp(40px,7vw,56px);line-height:1.1}
+.ph p{color:var(--ink-2);max-width:60ch;margin-top:6px}
+.why{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.why>summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:center}
+.why>summary::-webkit-details-marker{display:none}
+.why .q{width:36px;height:36px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-family:var(--fd);font-size:24px;font-weight:700;flex:none}
+.why b{font-size:15.5px}
+.why .bd{padding-top:12px;display:grid;gap:10px;color:var(--ink-2);font-size:14.5px}
+.edges{display:grid;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.edges li{display:grid;grid-template-columns:54px 1fr;gap:8px;font-size:14px}
+.edges .y{font-weight:800;color:var(--ink)}
+.tl{position:relative;margin-top:28px;padding-inline-start:46px}
+.tl::before{content:"";position:absolute;inset-inline-start:17px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--pa0),var(--pa1),var(--pa2),var(--pa3),var(--pa4),var(--pa5));border-radius:2px;opacity:.55}
+.era{position:relative;margin-bottom:26px}
+.era .node{position:absolute;inset-inline-start:-46px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--surface);border:3px solid var(--pc);display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--pc);z-index:1}
+.era.cur .node{background:var(--pc);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--pc) 22%,transparent)}
+.era.done .node{background:var(--pc);color:#fff}
+.era .yr{font-size:12.5px;font-weight:800;color:var(--pc);margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.era .here{background:var(--pc);color:#fff;border-radius:999px;padding:0 9px;font-size:11px}
+.era .box{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.era .box:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.era .box:focus-visible{outline:2px solid var(--pc);outline-offset:3px}
+.era .pic{position:relative;aspect-ratio:16/7;background:var(--pc);overflow:hidden;color:#fff}
+.era .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.era .box:hover .pic img{transform:scale(1.04)}
+.era .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.05) 65%)}
+.era .pic h3{position:absolute;bottom:12px;inset-inline:16px;z-index:1;font-family:var(--fd);font-weight:700;font-size:clamp(26px,5vw,36px);line-height:1.1}
+.era .body{padding:14px 16px 16px;display:grid;gap:12px}
+.era .short{font-size:14.5px;color:var(--ink-2)}
+.era .foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stack{display:flex;align-items:center}
+.stack .av{margin-inline-start:-10px}
+.stack .av:first-child{margin-inline-start:0}
+.stack .more{font-size:12px;font-weight:700;color:var(--muted);margin-inline-start:8px}
+.prog{font-size:12.5px;font-weight:700;color:var(--ink-2);display:flex;gap:6px;align-items:center}
+.prog .bar{width:90px;height:6px}
+.prog .bar>i{background:var(--pc)}
+
+/* ===== period page ===== */
+.back{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.3)}
+.back svg{width:16px;height:16px;transform:scaleX(-1)}
+.explain{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:760px){.explain{grid-template-columns:1.2fr 1fr}}
+.ex{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}
+.ex h3{font-size:14px;font-weight:800;color:var(--accent);margin-bottom:6px}
+.ex p{font-size:15px}
+.ex.big p{font-family:var(--fd);font-size:23px;line-height:1.55;font-weight:600}
+.picks{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:12px}
+.picks .hint{font-size:13.5px;color:var(--ink-2)}
+.meter{display:flex;gap:5px}
+.meter i{width:26px;height:6px;border-radius:9px;background:var(--sunken)}
+.meter i.on{background:var(--accent)}
+.n{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:var(--soft);color:var(--ink-2);border:1px solid var(--line-2);flex:none}
+.n.done{background:var(--done);border-color:var(--done);color:#fff}
+.n.reading{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.n.next{border:2px solid var(--accent);color:var(--accent);background:var(--surface)}
+.n svg{width:15px;height:15px}
+.authors{display:grid;gap:14px}
+.author{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.author .ah{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 18px;width:100%}
+.author .ah:hover{background:var(--soft)}
+.author .nm{font-family:var(--fd);font-weight:700;font-size:25px;line-height:1.15}
+.author .lf{font-size:12.5px;color:var(--muted)}
+.author .tg{font-size:13.5px;color:var(--accent);font-weight:700}
+.author .bio{padding:0 18px 4px;font-size:14px;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.works{display:grid;padding:8px 10px 10px}
+.work{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:8px 8px;border-radius:12px}
+.work:hover{background:var(--soft)}
+.work .wb{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:1px;min-width:0}
+.work .wt{font-weight:800;font-size:15px;line-height:1.5}
+.work .wm{font-size:12.5px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.work.mute .wt{color:var(--muted)}
+.pick{border:1.5px solid var(--line-2);background:var(--surface);border-radius:12px;padding:6px 11px;font-size:13px;font-weight:800;color:var(--ink-2);display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.pick svg{width:15px;height:15px}
+.pick[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pick:disabled{opacity:.45;cursor:not-allowed}
+.ev{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.ev li{display:grid;grid-template-columns:52px 14px 1fr;gap:10px;font-size:14px;line-height:1.7;padding:6px 0}
+.ev .y{font-weight:800;color:var(--ink-2);text-align:start}
+.ev .d{width:10px;height:10px;border-radius:50%;background:var(--line-2);margin-top:8px}
+.ev li.iran .d{background:var(--accent)}
+.ev .ir{color:var(--accent);font-weight:800;font-size:11.5px;margin-inline-start:6px}
+.story{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:6px 20px 8px}
+.story>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.story>summary::-webkit-details-marker{display:none}
+.story>summary h2{font-family:var(--fd);font-weight:700;font-size:28px}
+.story>summary .chev{transition:transform .15s}
+.story[open]>summary .chev{transform:rotate(-90deg)}
+.chapters{display:grid;gap:22px;padding:6px 0 18px;counter-reset:ch}
+.chapter{display:grid;gap:6px;max-width:68ch}
+.chapter h3{font-size:17px;font-weight:800;display:flex;gap:10px;align-items:baseline}
+.chapter h3::before{counter-increment:ch;content:counter(ch,persian);font-family:var(--fd);font-size:22px;color:var(--accent);min-width:18px}
+.chapter p{font-size:15.5px;line-height:2.05;color:var(--ink)}
+.profile{display:grid;gap:22px}
+.profile h3{font-size:16px;font-weight:800;color:var(--accent);margin-bottom:6px}
+.profile p{line-height:2.05;margin:0 0 10px}
+.profile ul{margin:4px 0 10px;padding-inline-start:20px;display:grid;gap:6px;line-height:1.95}
+.profile .clue{background:var(--accent-soft);border-radius:16px;padding:14px 16px}
+.prio-box{display:grid;gap:10px;padding:14px 16px;border-radius:16px;background:var(--accent-soft)}
+.crit{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.crit li{display:grid;grid-template-columns:26px 1fr;gap:8px;font-size:14px;line-height:1.8}
+.crit li b{display:block}
+.crit .n{width:24px;height:24px;font-size:12px}
+.prio-res{display:grid;gap:10px}
+.prio-res .it{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:14px}
+.prio-res .it b{display:block}
+.prio-res .it span{font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.thinking{display:flex;gap:10px;align-items:center;color:var(--ink-2);font-size:14px}
+.gl{display:grid;gap:10px}
+.gl div{font-size:14px} .gl b{font-weight:800}
+
+/* ===== sheets ===== */
+dialog{border:0;padding:0;color:var(--ink);background:var(--surface)}
+dialog::backdrop{background:rgba(8,12,11,.5);backdrop-filter:blur(2px)}
+dialog.sheet{width:min(660px,100%);max-width:100%;height:100%;max-height:100%;margin:0 0 0 auto;box-shadow:var(--shadow-lg)}
+@media(max-width:699px){dialog.sheet{margin:auto 0 0;height:94%;border-radius:22px 22px 0 0}}
+.sheet-in{height:100%;overflow-y:auto;overscroll-behavior:contain}
+.sheet-top{position:sticky;top:0;z-index:3;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line)}
+.sheet-top .st{font-weight:800;font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sheet-b{padding:20px 20px calc(40px + env(safe-area-inset-bottom,0px));display:grid;gap:26px}
+.bk-h{display:grid;gap:6px}
+.bk-h .e{font-size:12.5px;color:var(--muted);font-weight:700}
+.bk-h h2{font-family:var(--fd);font-weight:700;font-size:38px;line-height:1.1}
+.bk-h .te{font-size:20px;color:var(--muted);text-align:right}
+.byline{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:8px 12px 8px 8px;border-radius:999px;background:var(--soft);justify-self:start}
+.byline:hover{background:var(--sunken)}
+.byline b{font-size:14px}
+.statusbox{background:var(--soft);border-radius:18px;padding:14px 16px;display:grid;gap:10px}
+.bsec h3{font-size:16px;font-weight:800;margin-bottom:8px}
+.bsec ul{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+.rec{border:1px solid var(--line-2);border-radius:16px;padding:14px 16px;display:grid;gap:4px}
+.rec.best{border-color:var(--done);background:var(--done-soft)}
+.rec.warn{border-color:color-mix(in srgb,var(--warn) 45%,transparent);background:var(--warn-soft)}
+.rec .k{font-size:12.5px;font-weight:800;color:var(--done)}
+.rec.warn .k{color:var(--warn)}
+.rec .v{font-weight:800;font-size:16px}
+.rec .s{font-size:13.5px;color:var(--ink-2)}
+.tr{padding:10px 0;border-top:1px solid var(--line);display:grid;gap:2px;font-size:14px}
+.tr:first-child{border-top:0}
+.tr .s{font-size:13px;color:var(--muted)}
+.links{display:grid;gap:8px}
+.lk{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:3px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.lk:hover{border-color:var(--ink-2)}
+.lk .k{font-size:12px;font-weight:800;color:var(--accent)}
+.lk .t{font-weight:800}
+.lk .s{font-size:13.5px;color:var(--ink-2)}
+.ahero{display:grid;justify-items:center;text-align:center;gap:8px;padding-top:6px}
+.ahero h2{font-family:var(--fd);font-weight:700;font-size:40px;line-height:1.1}
+.cr{font-size:11px;color:var(--muted)}
+label.f{display:grid;gap:5px;font-size:14px;font-weight:700}
+label.f .hint{font-weight:400;font-size:12.5px;color:var(--muted)}
+input[type=text],input[type=number],input[type=time],select,textarea{background:var(--soft);border:1px solid var(--line-2);border-radius:11px;padding:8px 11px;font-size:15px;min-width:0;width:100%}
+textarea{min-height:78px;resize:vertical;line-height:1.8}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.g2{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media(max-width:480px){.g2{grid-template-columns:1fr}}
+.jd{display:flex;gap:6px}
+.stars{display:inline-flex;gap:2px;direction:ltr}
+.stars button{border:0;background:none;padding:2px;font-size:24px;line-height:1;color:var(--line-2)}
+.stars button.on{color:#C08A2B}
+.items{display:grid;gap:6px}
+.items>div{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;background:var(--soft);border-radius:11px;padding:8px 12px;font-size:14px}
+.libs{display:grid;gap:10px}
+.libc{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--surface)}
+.libc[aria-disabled="true"]{cursor:default;opacity:.62}
+.libc .fl{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-family:var(--fd);font-weight:700;font-size:24px;color:#fff}
+.libc b{font-size:16px}
+
+/* ===== journal ===== */
+.kpis{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.kpi .v{font-family:var(--fd);font-size:34px;font-weight:700;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--muted)}
+.chart{margin-top:12px}
+.chart h3{font-size:15px;font-weight:800}
+.chart .sub{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.chart svg{direction:ltr}
+.chart svg text{font-family:var(--f);font-size:11px;fill:var(--muted)}
+.chart svg .lbl{fill:var(--ink-2);font-size:12px}
+.chart svg .val{fill:var(--ink);font-size:12px;font-weight:700}
+.hm{overflow-x:auto}
+.sess{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:11px 16px;border-top:1px solid var(--line);font-size:14px}
+.sess:first-child{border-top:0}
+.sess .m{font-size:12.5px;color:var(--muted)}
+.quote{border-inline-start:3px solid var(--accent);padding:2px 14px;margin:0 0 16px;font-family:var(--fd);font-size:21px;line-height:1.7}
+.quote cite{display:block;font-family:var(--f);font-size:12.5px;color:var(--muted);font-style:normal;margin-top:2px}
+
+/* ===== onboarding ===== */
+.onb{display:grid;gap:16px}
+.dots{display:flex;gap:6px}
+.dots i{width:28px;height:4px;border-radius:9px;background:var(--line-2)}
+.dots i.on{background:var(--accent)}
+.how{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.how li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15px}
+.checks{display:grid;gap:8px}
+.checks label{display:flex;gap:10px;align-items:center;padding:10px 14px;border:1px solid var(--line-2);border-radius:13px;background:var(--surface);cursor:pointer;font-weight:700}
+.checks input{width:18px;height:18px;accent-color:var(--accent)}
+.startc{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;padding:10px;border:1px solid var(--line-2);border-radius:18px;background:var(--surface)}
+.startc:hover{border-color:var(--accent)}
+.startc .th{width:96px;height:72px;border-radius:12px;object-fit:cover;background:var(--accent)}
+.startc b{font-family:var(--fd);font-size:22px;font-weight:700;display:block;line-height:1.2}
+
+/* ===== timer, modal, toast ===== */
+.timerbar{position:fixed;z-index:35;inset-inline:12px;bottom:calc(var(--dock-h) + 10px + env(safe-area-inset-bottom,0px));max-width:520px;margin-inline:auto;background:var(--ink);color:var(--paper);border-radius:18px;padding:10px;padding-inline-start:16px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow-lg)}
+.timerbar .tt{flex:1;min-width:0;font-size:13px;line-height:1.5;overflow:hidden}
+.timerbar .tt b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.timerbar .clock{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px}
+.timerbar .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.live{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pl 1.6s infinite;flex:none}
+@keyframes pl{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.live{animation:none}.era .box,.era .pic img{transition:none}}
+dialog.modal{width:min(460px,calc(100% - 24px));border-radius:22px;box-shadow:var(--shadow-lg)}
+.modal-in{padding:20px;display:grid;gap:16px}
+.modal-in h3{font-family:var(--fd);font-size:26px;font-weight:700}
+.modal-f{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.toast{position:fixed;z-index:70;left:50%;transform:translateX(-50%);bottom:calc(var(--dock-h) + 80px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);padding:9px 18px;border-radius:13px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1}
+.tip{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:var(--paper);font-size:12.5px;padding:5px 9px;border-radius:7px;white-space:nowrap;transform:translate(-50%,calc(-100% - 8px));opacity:0}
+.tip.on{opacity:1}
+.loading{padding:120px 0;text-align:center;color:var(--muted)}
+</style>
+
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>سیر مطالعاتی</span>
+  <span style="display:flex;gap:6px;align-items:center"><button class="sync" id="install-btn" hidden style="cursor:pointer;font-weight:800;color:var(--accent)">⬇ نصب اپ</button><span class="sync" id="sync" data-s="loading"><i></i><span>در حال اتصال…</span></span></span>
+</div></div>
+<main id="view"><div class="loading">در حال باز کردن کتابخانه…</div></main>
+<nav class="dock" id="dock" aria-label="بخش‌ها"></nav>
+<div class="timerbar" id="timerbar" hidden></div>
+<dialog class="sheet" id="sheet" aria-labelledby="sh-title"></dialog>
+<dialog class="modal" id="modal"></dialog>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+"use strict";
+const HOSTED = !(window.claude && typeof window.claude.use === "function");
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+/* ===== helpers ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fa = s => String(s ?? "").replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+const faN = n => fa(Math.round(n));
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const toast = m => { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 2400); };
+
+/* ===== Jalali ===== */
+const J = (() => {
+  const div = (a, b) => ~~(a / b), mod = (a, b) => a - ~~(a / b) * b;
+  const br = [-61, 9, 38, 199, 426, 686, 756, 818, 1111, 1181, 1210, 1635, 2060, 2097, 2192, 2262, 2324, 2394, 2456, 3178];
+  function jalCal(jy, wl) { const gy = jy + 621; let lJ = -14, jp = br[0], jm, jump, leap, n, i;
+    for (i = 1; i < br.length; i++) { jm = br[i]; jump = jm - jp; if (jy < jm) break; lJ += div(jump, 33) * 8 + div(mod(jump, 33), 4); jp = jm; }
+    n = jy - jp; lJ += div(n, 33) * 8 + div(mod(n, 33) + 3, 4); if (mod(jump, 33) === 4 && jump - n === 4) lJ += 1;
+    const lG = div(gy, 4) - div((div(gy, 100) + 1) * 3, 4) - 150, march = 20 + lJ - lG; if (wl) return { gy, march };
+    if (jump - n < 6) n = n - jump + div(jump + 4, 33) * 33; leap = mod(mod(n + 1, 33) - 1, 4); if (leap === -1) leap = 4; return { leap, gy, march }; }
+  function g2d(gy, gm, gd) { let d = div((gy + div(gm - 8, 6) + 100100) * 1461, 4) + div(153 * mod(gm + 9, 12) + 2, 5) + gd - 34840408; return d - div(div(gy + 100100 + div(gm - 8, 6), 100) * 3, 4) + 752; }
+  function d2g(j0) { let j = 4 * j0 + 139361631; j = j + div(div(4 * j0 + 183187720, 146097) * 3, 4) * 4 - 3908; const i = div(mod(j, 1461), 4) * 5 + 308; const gd = div(mod(i, 153), 5) + 1, gm = mod(div(i, 153), 12) + 1, gy = div(j, 1461) - 100100 + div(8 - gm, 6); return { gy, gm, gd }; }
+  function j2d(jy, jm, jd) { const r = jalCal(jy, true); return g2d(r.gy, 3, r.march) + (jm - 1) * 31 - div(jm, 7) * (jm - 7) + jd - 1; }
+  function d2j(jdn) { const gy = d2g(jdn).gy; let jy = gy - 621; const r = jalCal(jy, false), f = g2d(gy, 3, r.march); let k = jdn - f, jm, jd;
+    if (k >= 0) { if (k <= 185) { jm = 1 + div(k, 31); jd = mod(k, 31) + 1; return { jy, jm, jd }; } k -= 186; } else { jy -= 1; k += 179; if (r.leap === 1) k += 1; }
+    jm = 7 + div(k, 30); jd = mod(k, 30) + 1; return { jy, jm, jd }; }
+  return { toJ: (y, m, d) => d2j(g2d(y, m, d)), toG: (y, m, d) => d2g(j2d(y, m, d)), mlen: (jy, jm) => jm <= 6 ? 31 : jm <= 11 ? 30 : (jalCal(jy, false).leap === 0 ? 30 : 29) };
+})();
+const MONTHS = ["فروردین", "اردیبهشت", "خرداد", "تیر", "مرداد", "شهریور", "مهر", "آبان", "آذر", "دی", "بهمن", "اسفند"];
+const pad = n => String(n).padStart(2, "0");
+const isoOf = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const todayIso = () => isoOf(new Date());
+const jOf = iso => { const [y, m, d] = iso.split("-").map(Number); return J.toJ(y, m, d); };
+const jDate = (iso, yr = true) => { if (!iso) return ""; const j = jOf(iso); return fa(`${j.jd} ${MONTHS[j.jm - 1]}${yr ? " " + j.jy : ""}`); };
+const isoFromJ = (y, m, d) => { const g = J.toG(y, m, d); return `${g.gy}-${pad(g.gm)}-${pad(g.gd)}`; };
+const hm = ts => { const d = new Date(ts); return fa(`${pad(d.getHours())}:${pad(d.getMinutes())}`); };
+const fmtMin = m => { m = Math.round(m); if (m < 60) return `${fa(m)} دقیقه`; const h = Math.floor(m / 60), r = m % 60; return r ? `${fa(h)} ساعت و ${fa(r)} دقیقه` : `${fa(h)} ساعت`; };
+const fmtH = m => { const h = m / 60; return h >= 10 ? faN(h) : fa(Math.round(h * 10) / 10); };
+
+/* ===== vocabulary ===== */
+const THEMES = { women: "زن و جایگاهش", class: "طبقه، پول و فقر", empire: "استعمار و امپراتوری", war: "جنگ و بحران" };
+const FORMS = { novel: "رمان", play: "نمایشنامه", novella: "رمان کوتاه", stories: "داستان کوتاه", essay: "جستار" };
+const DIFF = { 1: "روان", 2: "متوسط", 3: "سنگین" };
+const STATUS = { want: "بعداً می‌خوانم", reading: "در حال خواندن", done: "خوانده‌ام", paused: "نگه داشته‌ام", dropped: "رها کردم" };
+const ORIGIN = { England: "انگلستان", Ireland: "ایرلند", Scotland: "اسکاتلند", Wales: "ولز", Nigeria: "نیجریه", "South Africa": "آفریقای جنوبی", Dominica: "دومینیکا", India: "هند", Japan: "ژاپن", Trinidad: "ترینیداد", "Northern Ireland": "ایرلند شمالی", Zimbabwe: "زیمبابوه", Poland: "لهستان", Canada: "کانادا", Iran: "ایران", "New Zealand": "نیوزیلند" };
+const PLACES = ["خانه", "محل کار", "دانشگاه", "مترو", "کافه", "کتابخانه", "سفر"];
+const QUESTIONS = [["context", "چه اتفاق تاریخی یا اجتماعی‌ای پشت این کتاب بود؟"], ["influence", "نویسنده از چه کسی تأثیر گرفته، یا با چه کسی مخالف است؟"], ["change", "این کتاب با کتاب قبلی‌ای که خواندم چه فرقی داشت؟"], ["own", "چه چیزی از این کتاب با من ماند؟"]];
+const MOODS = [["short", "کوتاه و سبک"], ["play", "نمایشنامه"], ["funny", "طنز"], ["dark", "تاریک و گوتیک"], ["romance", "عاشقانه"], ["film", "فقط فیلم ببینم"]];
+const IC = {
+  today: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>',
+  path: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="6" cy="19" r="2"/><path d="M8 5h4a4 4 0 0 1 4 4v1M16 14v1a4 4 0 0 1-4 4H8"/></svg>',
+  journal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6z"/><path d="M6 3v18M10 8h5M10 12h5"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  stop: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  chev: '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></svg>'
+};
+const VIEWS = [["today", "امروز"], ["path", "مسیر"], ["journal", "دفترچه"]];
+
+/* ===== state ===== */
+const S = {
+  countries: [], cid: "england", C: null,
+  periods: [], pById: {}, works: [], wById: {}, authors: [], aById: {}, out: {}, inn: {}, portraits: {},
+  books: {}, sessions: {}, prefs: { kind: "prefs" }, active: null,
+  view: "today", periodView: null, pathMode: "time", theme: "women", folds: new Set(), mood: null,
+  jTab: "books", onbStep: 1, onbRead: new Set(), sheet: null
+};
+
+/* ===== storage: private per-viewer db (docs: b-<work>, s-<id>, prefs, active) ===== */
+const Store = {
+  mode: "loading", col: null, chains: {}, timers: {}, dirty: new Set(), LS: "siir-motaleati-v1",
+  async init() {
+    let ok = false;
+    try { const c = window.claude; if (c && typeof c.use === "function") { const [db, user] = await Promise.all([c.use("db"), c.use("user")]);
+      if (db && user) { const id = await user.id(); if (id) { this.col = db.collection("data/users/" + id); this.mode = "db"; ok = true; this.sub(); } } } } catch (e) { ok = false; }
+    if (!ok) { this.mode = "local"; let d = {}; try { d = JSON.parse(localStorage.getItem(this.LS) || "{}") || {}; } catch (e) {} ingest(d); changed(); }
+    setSync();
+  },
+  sub() { this.col.onSnapshot(snap => { const d = {}; snap.docs.forEach(x => { if (x.exists) d[x.id] = x.data(); }); ingest(d); changed(); }, () => { this.mode = "error"; setSync(); }); },
+  write(id, obj, delay = 0) { this.dirty.add(id); clearTimeout(this.timers[id]); this.timers[id] = setTimeout(() => this.flush(id, obj), delay); },
+  flush(id, obj) {
+    if (this.mode === "loading") { this.timers[id] = setTimeout(() => this.flush(id, obj), 400); return; }
+    this.timers[id] = null;
+    if (this.mode !== "db") { try { localStorage.setItem(this.LS, JSON.stringify(allDocs())); } catch (e) {} this.dirty.delete(id); return; }
+    const body = obj ? JSON.parse(JSON.stringify(obj)) : null;
+    this.chains[id] = (this.chains[id] || Promise.resolve()).then(() => body ? this.col.doc(id).set(body) : this.col.doc(id).delete())
+      .then(() => { if (!this.timers[id]) this.dirty.delete(id); })
+      .catch(e => { this.dirty.delete(id); toast(e && e.code === "quota_exceeded" ? "فضای ذخیره پر شده است." : "ذخیره نشد؛ دوباره امتحان کنید."); });
+  }
+};
+function ingest(docs) {
+  const books = {}, sessions = {}; let prefs = null, active = null;
+  for (const [id, d] of Object.entries(docs)) { if (!d || typeof d !== "object") continue;
+    if (d.kind === "book" && d.workId) books[d.workId] = d; else if (d.kind === "session") sessions[id] = d; else if (id === "prefs") prefs = d; else if (id === "active") active = d.workId ? d : null; }
+  for (const id of Store.dirty) {
+    if (id.startsWith("b-")) { const w = id.slice(2); if (S.books[w]) books[w] = S.books[w]; }
+    else if (id.startsWith("s-")) { if (S.sessions[id]) sessions[id] = S.sessions[id]; else delete sessions[id]; }
+    else if (id === "prefs") prefs = S.prefs; else if (id === "active") active = S.active;
+  }
+  S.books = books; S.sessions = sessions; S.prefs = prefs || { kind: "prefs" }; S.active = active;
+}
+function allDocs() { const o = {}; for (const [w, b] of Object.entries(S.books)) o["b-" + w] = b; Object.assign(o, S.sessions); o.prefs = S.prefs; o.active = S.active || { kind: "active", workId: null }; return o; }
+function setSync() { const el = $("#sync"); el.dataset.s = Store.mode; el.querySelector("span").textContent = { loading: "در حال اتصال…", db: "ذخیره در حساب شما", local: HOSTED ? "ذخیره در همین دستگاه" : "فقط در این مرورگر", error: "اتصال قطع شد" }[Store.mode]; }
+
+/* ===== user data ===== */
+const book = w => S.books[w] || null;
+const st = w => (S.books[w] && S.books[w].status) || "";
+const picked = w => !!(S.books[w] && S.books[w].picked);
+function saveBook(w, patch, delay = 0) { const cur = S.books[w] || { kind: "book", workId: w, notes: {}, quotes: [], characters: [] }; S.books[w] = Object.assign({}, cur, patch, { updatedAt: Date.now() }); Store.write("b-" + w, S.books[w], delay); }
+function savePrefs(p, delay = 0) { S.prefs = Object.assign({ kind: "prefs" }, S.prefs, p); Store.write("prefs", S.prefs, delay); }
+const libPrefs = () => (S.prefs.libs || {})[S.cid] || (S.cid === "england" && S.prefs.pinPeriod ? { pinPeriod: S.prefs.pinPeriod } : {});
+function saveLib(p) { const libs = Object.assign({}, S.prefs.libs); libs[S.cid] = Object.assign({}, libPrefs(), p); savePrefs({ libs }); }
+function setActive(a) { S.active = a; Store.write("active", a || { kind: "active", workId: null }); }
+const sessOf = w => Object.entries(S.sessions).filter(([, s]) => s.workId === w).sort((a, b) => b[1].start - a[1].start);
+const lastPage = w => sessOf(w).reduce((p, [, s]) => Math.max(p, s.pageTo || 0), 0);
+const pagesOf = w => (book(w) && book(w).pages) || (S.wById[w] && S.wById[w].pages_approx) || 0;
+const minsOf = s => (s.end - s.start) / 60000;
+function speed() { let p = 0, m = 0; for (const s of Object.values(S.sessions)) { const pg = (s.pageTo || 0) - (s.pageFrom || 0); if (pg > 0 && minsOf(s) > 2) { p += pg; m += minsOf(s); } } return m ? p / (m / 60) : 0; }
+
+/* ===== content logic ===== */
+const readable = w => w.translation_gate === "available" || w.translation_gate === "only-abridged" || w.translation_gate === "unknown";
+const noTrans = w => w.translation_gate === "none";
+const worksOf = pid => S.works.filter(w => w.period_id === pid);
+const coreOf = pid => worksOf(pid).filter(w => w.core && !noTrans(w)).sort((a, b) => a.year - b.year);
+const orderOf = pid => ((libPrefs().order || {})[pid]) || null;
+const picksOf = pid => { const o = (orderOf(pid) || {}).ids || [], ix = w => { const i = o.indexOf(w.id); return i >= 0 ? i : 999; }; return worksOf(pid).filter(w => picked(w.id)).sort((a, b) => ix(a) - ix(b) || a.year - b.year); };
+const planOf = pid => { const p = picksOf(pid); return p.length ? p : coreOf(pid); };
+const authorsOf = pid => { const ws = worksOf(pid), first = {}; ws.forEach(w => { if (!(w.author_id in first) || w.year < first[w.author_id]) first[w.author_id] = w.year; }); return S.authors.filter(a => a.id in first).sort((a, b) => first[a.id] - first[b.id]); };
+const unreadW = w => !["done", "reading", "dropped"].includes(st(w.id));
+const hook = w => { const t = w.why_it_matters_fa || ""; const i = t.search(/[.؛!؟]/); return (i > 30 && i < 150 ? t.slice(0, i + 1) : t.slice(0, 120) + (t.length > 120 ? "…" : "")); };
+const pYears = p => `${fa(p.range[0])} تا ${p.range[1] >= 2025 ? "امروز" : fa(p.range[1])}`;
+const pColor = p => `var(--pa${S.periods.indexOf(p) % 6})`;
+const pin = () => { const x = libPrefs().pinPeriod; return x && S.pById[x.id] ? x : null; };
+const doneRound = (w, pn) => st(w.id) === "done" && (!pn || w.period_id !== pn.id || ((book(w.id) || {}).finished || "") >= pn.at);
+const todo = w => { const pn = pin(); if (["reading", "dropped"].includes(st(w.id))) return false; if (pn && w.period_id === pn.id) return !doneRound(w, pn); return st(w.id) !== "done"; };
+function curPeriod() { const pn = pin(); if (pn && planOf(pn.id).some(w => !doneRound(w, pn))) return pn.id; for (const p of S.periods) if (planOf(p.id).some(w => st(w.id) !== "done")) return p.id; return S.periods[S.periods.length - 1].id; }
+const nextBook = () => planOf(curPeriod()).find(todo) || null;
+function bestTrans(w) {
+  const tp = w.translation_pick; if (!tp || !tp.translator) return null; const name = tp.translator.split(" (")[0];
+  const m = (w.translations || []).find(t => t.translator && (t.translator.includes(name) || name.includes(t.translator)));
+  return Object.assign({}, m || {}, { translator: name, reason: tp.reason_fa, url: tp.source_url });
+}
+function applyAccent(pid) { const p = S.pById[pid]; if (!p) return; document.documentElement.style.setProperty("--accent", getComputedStyle(document.documentElement).getPropertyValue(`--pa${S.periods.indexOf(p) % 6}`).trim()); }
+
+/* ===== images ===== */
+const moodSrc = p => p.mood && p.mood.file ? p.mood.file : "";
+function avatar(aid, cls = "") {
+  const a = S.aById[aid]; const pt = S.portraits[aid];
+  if (pt) return `<img class="av ${cls}" src="${pt.src}" alt="${esc(a ? a.name_fa : "")}" loading="lazy">`;
+  return `<span class="av ${cls}" aria-hidden="true">${esc(((a && a.name_fa) || "؟").replace(/^(ویلیام|جان|جین|جورج|چارلز|تامس|توماس|مری|سر|دیوید|هربرت|جوزف)\s+/, "").trim()[0] || "؟")}</span>`;
+}
+const imgCredit = m => m ? `${esc(m.title_fa || "")}${m.artist ? "، " + esc(m.artist) : ""}${m.year ? "، " + fa(m.year) : ""}${m.license ? " · " + esc(m.license) : ""}` : "";
+
+/* ===== data load ===== */
+async function loadCountry(cid) {
+  const c = S.countries.find(x => x.id === cid) || S.countries[0]; S.cid = c.id; S.C = c;
+  const d = await (await fetch(c.file, { cache: "no-cache" })).json();
+  S.periods = d.periods; S.pById = {}; S.periods.forEach(p => S.pById[p.id] = p);
+  S.authors = d.authors; S.aById = {}; S.authors.forEach(a => S.aById[a.id] = a);
+  S.works = d.works.sort((a, b) => a.year - b.year); S.wById = {}; S.out = {}; S.inn = {};
+  S.works.forEach(w => { S.wById[w.id] = w; S.out[w.id] = []; S.inn[w.id] = []; });
+  for (const w of S.works) for (const c2 of (w.connections || [])) { if (!S.wById[c2.to] || c2.to === w.id) continue; S.out[w.id].push(c2); S.inn[c2.to].push(Object.assign({ from: w.id }, c2)); }
+  S.country = d.country || {};
+  if (c.portraits) fetch(c.portraits, { cache: "no-cache" }).then(r => r.json()).then(p => { S.portraits = p || {}; changed(); }).catch(() => {});
+}
+
+/* ===== shell ===== */
+function dockHtml() { return VIEWS.map(([k, l]) => `<button data-view="${k}" ${S.view === k && !S.periodView ? 'aria-current="page"' : ""}>${IC[k]}<span>${l}</span></button>`).join(""); }
+function go(v) { if (!VIEWS.some(x => x[0] === v)) v = "today"; S.view = v; S.periodView = null; try { history.replaceState(null, "", "#" + v); } catch (e) {} render(); window.scrollTo({ top: 0 }); }
+function openPeriod(pid) { S.periodView = pid; render(); window.scrollTo({ top: 0 }); }
+function render() {
+  $("#dock").innerHTML = dockHtml();
+  applyAccent(S.periodView || curPeriod());
+  $("#view").innerHTML = S.periodView ? vPeriod(S.pById[S.periodView]) : ({ today: vToday, path: vPath, journal: vJournal })[S.view]();
+  renderTimer();
+}
+function changed() {
+  if (!S.works.length) return;
+  const a = document.activeElement, typing = a && (a.tagName === "TEXTAREA" || (a.tagName === "INPUT" && !["checkbox", "file"].includes(a.type)));
+  if (!(typing && $("#view").contains(a))) render();
+  if ($("#sheet").open && !(typing && $("#sheet").contains(a))) renderSheet();
+  renderTimer();
+}
+
+/* ===== rows ===== */
+function statusPill(w) { const s = st(w); if (!s) return ""; return `<span class="pill ${s === "done" ? "done" : s === "reading" ? "reading" : "plain"}">${STATUS[s]}</span>`; }
+function row(w, lead, sub) {
+  return `<button class="row" data-open="${w.id}">${lead || avatar(w.author_id, "sm")}<span><span class="t">${esc(w.title_fa)}</span><div class="m">${esc(w.author_fa)} · ${fa(w.year)}${w.form === "play" ? " · نمایشنامه" : ""}</div>${sub === "" ? "" : `<div class="h">${esc(sub || hook(w))}</div>`}</span><span class="end">${statusPill(w.id) || (noTrans(w) ? '<span class="pill warn">بی‌ترجمه</span>' : "")}${IC.chev}</span></button>`;
+}
+function numLead(w, i, isNext) { const s = st(w.id); return `<span class="n ${s === "done" ? "done" : s === "reading" ? "reading" : isNext ? "next" : ""}" aria-hidden="true">${s === "done" ? IC.check : fa(i + 1)}</span>`; }
+
+/* ===== HERO ===== */
+function hero(p, opts = {}) {
+  const src = moodSrc(p);
+  return `<section class="hero" style="--accent:${pColor(p)};background:${pColor(p)}">${src ? `<img class="bg" src="${esc(src)}" alt="" loading="eager">` : `<span class="pat"></span>`}
+    <div class="wrap">${opts.back ? `<button class="back" data-act="back">${IC.arrow} مسیر</button>` : `<button class="lib" data-act="libs">${IC.globe} ${esc(S.C.name_fa)} <span style="opacity:.7">▾</span></button>`}
+      <span class="eb">${esc(opts.eyebrow || "")}</span><h1>${esc(p.title_fa)}</h1><div class="yrs num">${pYears(p)}</div>${p.in_short_fa ? `<p class="lead">${esc(p.in_short_fa)}</p>` : p.tagline_fa ? `<p class="lead">${esc(p.tagline_fa)}</p>` : ""}</div>
+    ${p.mood && p.mood.file ? `<span class="cred">${imgCredit(p.mood)}</span>` : ""}</section>`;
+}
+
+/* ===== TODAY ===== */
+function vToday() {
+  if (Store.mode === "loading") return `<div class="loading">در حال باز کردن انتخاب‌ها و یادداشت‌های شما…</div>`;
+  if (!S.prefs.onboarded) return localNote() + onboarding();
+  const cp = S.pById[curPeriod()];
+  const reading = S.works.filter(w => st(w.id) === "reading").sort((a, b) => (book(b.id).updatedAt || 0) - (book(a.id).updatedAt || 0));
+  const justDone = S.works.find(w => st(w.id) === "done" && book(w.id).finished && (Date.now() - new Date(book(w.id).finished).getTime()) < 4 * 864e5 && !Object.values(book(w.id).notes || {}).some(Boolean) && !book(w.id).reflectDismissed);
+  let h = hero(cp, { eyebrow: "دوره‌ی فعلی شما" }) + `<div class="wrap lift">` + localNote();
+  if (justDone) h += `<section class="now" style="margin-bottom:14px"><span class="k" style="color:var(--done)">کتاب تمام شد</span><h2>«${esc(justDone.title_fa)}» را تمام کردید</h2><p class="ink2">حالا که ذهنتان تازه است، به چهار سؤال کوتاه جواب بدهید؛ همین یادداشت‌ها کتاب‌ها را به هم وصل می‌کنند.</p><div class="actions"><button class="btn primary big" data-act="reflect" data-w="${justDone.id}">جواب دادن به چهار سؤال</button><button class="btn link" data-act="reflect-skip" data-w="${justDone.id}">بعداً</button></div></section>`;
+  if (reading.length) h += nowCard(reading[0]);
+  else if (!justDone) {
+    const nx = nextBook(); const hasPicks = picksOf(cp.id).length;
+    if (nx) h += `<section class="now"><span class="k">${hasPicks ? "کتاب بعدی از انتخاب‌های شما" : "پیشنهاد ما برای شروع"}</span><div class="head">${avatar(nx.author_id, "lg")}<div><h2>${esc(nx.title_fa)}</h2><div class="by">${esc(nx.author_fa)} · ${fa(nx.year)}</div></div></div><p class="ink2">${esc(hook(nx))}</p>${transBrief(nx)}<div class="actions"><button class="btn primary big" data-act="begin" data-w="${nx.id}">شروعش می‌کنم</button><button class="btn" data-open="${nx.id}">درباره‌ی کتاب</button></div></section>`;
+  }
+  if (!picksOf(cp.id).length) h += `<section class="cta sec"><h3>کتاب‌های این دوره را خودتان انتخاب کنید</h3><p class="ink2 small">در «${esc(cp.title_fa)}» ${fa(authorsOf(cp.id).length)} نویسنده با ${fa(worksOf(cp.id).length)} اثر منتظرند. از میانشان ۴ یا ۵ کتاب برگزینید تا مسیر شما ساخته شود.</p><div><button class="btn primary" data-period="${cp.id}">دیدن نویسنده‌ها و انتخاب</button></div></section>`;
+  else { const rest = planOf(cp.id).filter(w => w.id !== (reading[0] || {}).id); if (rest.length) h += `<div class="sec"><div class="sec-h"><h2>انتخاب‌های شما در این دوره</h2><button class="btn link small" data-period="${cp.id}">ویرایش</button></div><div class="list">${rest.map((w, i) => row(w, numLead(w, planOf(cp.id).indexOf(w), w === nextBook()))).join("")}</div></div>`; }
+  h += moodBlock() + weekLine() + `</div>`;
+  return h;
+}
+function nowCard(w) {
+  const tot = pagesOf(w.id), lp = lastPage(w.id), pct = tot ? clamp(lp / tot, 0, 1) : 0;
+  const mins = sessOf(w.id).reduce((a, [, s]) => a + minsOf(s), 0), sp = speed(), left = tot && sp && lp ? (tot - lp) / sp * 60 : 0;
+  const on = S.active && S.active.workId === w.id;
+  return `<section class="now"><span class="k">در حال خواندن</span><div class="head">${avatar(w.author_id, "lg")}<div><h2>${esc(w.title_fa)}</h2><div class="by">${esc(w.author_fa)} · ${fa(w.year)}</div></div></div>
+    ${tot ? `<div><div class="bar" role="progressbar" aria-valuenow="${Math.round(pct * 100)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.max(pct * 100, 2)}%"></i></div><div class="facts num" style="margin-top:8px"><span>${lp ? `صفحه‌ی <b>${fa(lp)}</b> از ${fa(tot)}` : `${fa(tot)} صفحه`}</span>${mins ? `<span>تا حالا <b>${fmtMin(mins)}</b></span>` : ""}${left > 0 ? `<span>حدود <b>${fmtMin(left)}</b> مانده</span>` : ""}</div></div>` : ""}
+    <div class="actions">${on ? `<button class="btn primary big" data-act="stop">${IC.stop} پایان جلسه</button>` : `<button class="btn primary big" data-act="start" data-w="${w.id}">${IC.play} شروع جلسه‌ی خواندن</button>`}<button class="btn" data-open="${w.id}">صفحه‌ی کتاب</button></div>
+    ${on || mins ? "" : `<p class="xs muted">پیش از خواندن «شروع جلسه» را بزنید و در پایان «پایان». زمان، مکان و صفحه‌ها آمارتان را می‌سازند.</p>`}</section>`;
+}
+function transBrief(w) { const t = bestTrans(w); return t ? `<p class="small"><span class="muted">ترجمه‌ی پیشنهادی:</span> <b>${esc(t.translator)}</b>${t.publisher ? ` <span class="muted">(${esc(t.publisher)})</span>` : ""}</p>` : ""; }
+function moodBlock() {
+  let h = `<details class="fold sec" data-fold="mood" ${S.folds.has("mood") ? "open" : ""}><summary>حوصله‌ی چیز دیگری دارید؟ <span class="c">کوتاه، نمایشنامه، طنز، فیلم ${IC.chev}</span></summary><div class="in"><div class="chips">${MOODS.map(([k, l]) => `<button class="chip" data-mood="${k}" aria-pressed="${S.mood === k}">${l}</button>`).join("")}</div>`;
+  if (S.mood) h += moodResults();
+  return h + `</div></details>`;
+}
+function moodResults() {
+  const m = S.mood, cp = curPeriod(), idx = id => S.periods.findIndex(p => p.id === id);
+  let pool = S.works.filter(unreadW); const tag = (w, ...t) => (w.mood_tags || []).some(x => t.includes(x));
+  pool = m === "film" ? pool.filter(w => (w.adaptations || []).length) : pool.filter(readable);
+  if (m === "short") pool = pool.filter(w => ["short", "medium"].includes(w.length) && (w.difficulty || 1) <= 2);
+  if (m === "play") pool = pool.filter(w => w.form === "play");
+  if (m === "funny") pool = pool.filter(w => tag(w, "funny", "satire"));
+  if (m === "dark") pool = pool.filter(w => tag(w, "dark", "gothic"));
+  if (m === "romance") pool = pool.filter(w => tag(w, "romance"));
+  pool.sort((a, b) => Math.abs(idx(a.period_id) - idx(cp)) - Math.abs(idx(b.period_id) - idx(cp)) || (b.core - a.core) || a.year - b.year);
+  const pick = pool.slice(0, 3);
+  if (!pick.length) return `<div class="empty">کتاب خوانده‌نشده‌ای با این حال‌وهوا نماند.</div>`;
+  return `<div class="list">${pick.map(w => { if (m !== "film") return row(w); const a = w.adaptations[0]; return row(w, null, `${a.title}${a.year ? " (" + fa(a.year) + ")" : ""}${a.by ? "، " + a.by : ""}`); }).join("")}</div>`;
+}
+function weekLine() {
+  const ses = Object.values(S.sessions); if (!ses.length) return "";
+  const wk = ses.filter(s => Date.now() - s.start < 7 * 864e5); const m = wk.reduce((a, s) => a + minsOf(s), 0);
+  return `<div class="sec"><button class="btn quiet wide" data-view="journal" style="justify-content:space-between;padding:14px 16px"><span>این هفته: <b class="num">${m ? fmtMin(m) : "هنوز نخوانده‌اید"}</b>${wk.length ? ` در ${fa(wk.length)} جلسه` : ""}</span><span class="small">آمار کامل</span></button></div>`;
+}
+function onboarding() {
+  const step = S.onbStep, p0 = S.periods[0], p1 = S.periods[1];
+  let h = hero(p0, { eyebrow: "به کتابخانه‌ی شخصی‌تان خوش آمدید" }) + `<div class="wrap lift"><section class="now onb"><div class="dots" aria-label="قدم ${fa(step)} از ۳">${[1, 2, 3].map(i => `<i class="${i <= step ? "on" : ""}"></i>`).join("")}</div>`;
+  if (step === 1) h += `<h2 style="font-size:28px">این‌جا چطور کار می‌کند؟</h2><ol class="how">
+      <li><span class="n">۱</span><span>ادبیات انگلیس از عصر شکسپیر تا امروز به <b>${fa(S.periods.length)} دوره</b> تقسیم شده است. برای هر دوره توضیح داده‌ایم اسمش از کجا آمده و چرا از آن سال‌ها.</span></li>
+      <li><span class="n">۲</span><span>در هر دوره <b>نویسنده‌های مهم</b> را با زندگی‌نامه و آثار شاخصشان می‌بینید و خودتان <b>۴ یا ۵ کتاب</b> انتخاب می‌کنید.</span></li>
+      <li><span class="n">۳</span><span>موقع خواندن یک <b>جلسه</b> ثبت می‌کنید و بعد از هر کتاب به <b>چهار سؤال</b> جواب می‌دهید.</span></li></ol>
+      <div class="actions"><button class="btn primary big" data-act="onb-next">بعدی</button></div>`;
+  if (step === 2) { const ids = [...new Set([...coreOf(p0.id).map(w => w.id), ...S.works.filter(w => w.already_read).map(w => w.id)])].filter(i => S.wById[i]);
+    h += `<h2 style="font-size:28px">کدام‌ها را قبلاً خوانده‌اید؟</h2><p class="ink2 small">به‌عنوان «خوانده‌شده» ثبت می‌شوند و هر وقت خواستید دوباره می‌خوانیدشان. اگر هیچ‌کدام، «بعدی» را بزنید.</p>
+      <div class="checks">${ids.map(i => `<label><input type="checkbox" data-onbread="${i}" ${S.onbRead.has(i) ? "checked" : ""}>${esc(S.wById[i].title_fa)} <span class="muted xs" style="font-weight:400">${esc(S.wById[i].author_fa)}</span></label>`).join("")}</div>
+      <div class="actions"><button class="btn primary big" data-act="onb-next">بعدی</button><button class="btn link" data-act="onb-back">قبلی</button></div>`; }
+  if (step === 3) h += `<h2 style="font-size:28px">از کجا شروع کنیم؟</h2><p class="ink2 small">بعداً هر وقت خواستید می‌توانید دوره را عوض کنید.</p>
+      ${[p0, p1].map((p, i) => `<button class="startc" data-act="onb-start" data-p="${p.id}">${moodSrc(p) ? `<img class="th" src="${esc(moodSrc(p))}" alt="">` : `<span class="th" style="background:${pColor(p)}"></span>`}<span><b>${esc(p.title_fa)}</b><span class="small ink2">${esc(p.in_short_fa || p.tagline_fa || "")}</span>${i === 0 ? ' <span class="pill sug">از ابتدا</span>' : ' <span class="pill plain">تولد رمان</span>'}</span></button>`).join("")}
+      <div class="actions"><button class="btn link" data-act="onb-back">قبلی</button></div>`;
+  return h + `</section></div>`;
+}
+
+function localNote() {
+  if (HOSTED || (Store.mode !== "local" && Store.mode !== "error")) return "";
+  return `<section class="rec warn" style="margin-bottom:14px"><span class="k">این صفحه به حساب Claude شما وصل نیست</span><span class="s">انتخاب‌ها و یادداشت‌هایی که در حسابتان ثبت کرده‌اید این‌جا دیده نمی‌شوند و چیزهایی که این‌جا ثبت کنید فقط در همین مرورگر می‌ماند؛ بعضی مرورگرهای گوشی آن را با بستن صفحه پاک می‌کنند. برای اینکه همه‌چیز ذخیره بماند و روی گوشی و لپ‌تاپ یکی باشد، صفحه را در اپ Claude یا در مرورگری باز کنید که با حساب خودتان وارد claude.ai شده‌اید.</span></section>`;
+}
+
+/* ===== PATH (timeline) ===== */
+function vPath() {
+  const cp = curPeriod(); const c = S.country;
+  let h = `<div class="wrap ph"><button class="btn quiet sm" data-act="libs">${IC.globe} ${esc(S.C.name_fa)} ▾</button><h1 style="margin-top:10px">مسیر شما</h1><p>از ${esc(S.periods[0].title_fa)} تا امروز. روی هر دوره بزنید تا نویسنده‌ها و آثارشان را ببینید و کتاب‌هایتان را انتخاب کنید.</p>
+    ${c.why_periods_fa ? `<details class="why" data-fold="why" ${S.folds.has("why") ? "open" : ""}><summary><span class="q">؟</span><span><b>چرا ${fa(S.periods.length)} دوره؟</b><br><span class="small muted">این تقسیم‌بندی از کجا آمده و مرزهایش چیست</span></span></summary><div class="bd"><p>${esc(c.why_periods_fa)}</p>${(c.edges || []).length ? `<ul class="edges">${c.edges.map(e => `<li><span class="y num">${fa(e.year)}</span><span>${esc(e.text_fa)}</span></li>`).join("")}</ul>` : ""}</div></details>` : ""}
+    <div class="seg" role="group" style="margin-top:18px"><button data-pmode="time" aria-pressed="${S.pathMode === "time"}">خط زمان</button><button data-pmode="theme" aria-pressed="${S.pathMode === "theme"}">به ترتیب موضوع</button></div>`;
+  h += S.pathMode === "time" ? timeline(cp) : themesHtml();
+  return h + `</div>`;
+}
+function timeline(cp) {
+  return `<div class="tl">${S.periods.map((p, i) => {
+    const plan = planOf(p.id), done = plan.filter(w => st(w.id) === "done").length, auth = authorsOf(p.id), hasPicks = picksOf(p.id).length;
+    const isCur = p.id === cp, allDone = plan.length && done >= plan.length;
+    return `<article class="era ${isCur ? "cur" : ""} ${allDone ? "done" : ""}" style="--pc:${pColor(p)}"><span class="node">${allDone ? IC.check.replace('stroke-width="3"', 'stroke-width="3" width="16" height="16"') : fa(i + 1)}</span>
+      <div class="yr num">${pYears(p)}${isCur ? '<span class="here">الان اینجایید</span>' : ""}</div>
+      <button class="box" data-period="${p.id}" aria-label="${esc(p.title_fa)}"><div class="pic">${moodSrc(p) ? `<img src="${esc(moodSrc(p))}" alt="" loading="lazy">` : ""}<h3>${esc(p.title_fa)}</h3></div>
+        <div class="body"><p class="short">${esc(p.in_short_fa || p.tagline_fa || "")}</p>
+          <div class="foot"><span class="stack">${auth.slice(0, 6).map(a => avatar(a.id, "sm")).join("")}${auth.length > 6 ? `<span class="more">+${fa(auth.length - 6)}</span>` : ""}<span class="more">${fa(auth.length)} نویسنده</span></span>
+          <span class="prog">${hasPicks ? `<span class="bar"><i style="width:${plan.length ? done / plan.length * 100 : 0}%"></i></span>${fa(done)} از ${fa(plan.length)}` : `<span class="muted">هنوز انتخاب نکرده‌اید</span>`}</span></div></div></button></article>`;
+  }).join("")}</div>`;
+}
+function themesHtml() {
+  const t = S.theme, ws = S.works.filter(w => (w.themes || []).includes(t) && !noTrans(w)), done = ws.filter(w => st(w.id) === "done").length;
+  let h = `<p class="small ink2" style="margin:14px 0 10px">یک موضوع را انتخاب کنید و ببینید از عصر شکسپیر تا امروز چطور عوض شده است.</p><div class="chips" style="margin-bottom:16px">${Object.entries(THEMES).map(([k, l]) => `<button class="chip" data-theme="${k}" aria-pressed="${t === k}">${l}</button>`).join("")}</div><div class="sec-h"><h2 style="font-size:22px">${THEMES[t]}</h2><p class="num">${fa(done)} از ${fa(ws.length)} خوانده‌شده</p></div><div class="list">`;
+  let last = null; ws.forEach(w => { if (w.period_id !== last) { h += `<div class="label" style="padding:10px 16px 4px;background:var(--soft);border-top:1px solid var(--line);color:${pColor(S.pById[w.period_id])}">${esc(S.pById[w.period_id].title_fa)}</div>`; last = w.period_id; } h += row(w); });
+  return h + `</div>`;
+}
+
+/* ===== PERIOD PAGE ===== */
+function vPeriod(p) {
+  const isCur = curPeriod() === p.id, pk = picksOf(p.id), auth = authorsOf(p.id);
+  let h = hero(p, { back: true, eyebrow: `دوره‌ی ${fa(S.periods.indexOf(p) + 1)} از ${fa(S.periods.length)}` }) + `<div class="wrap lift">`;
+  h += `<section class="explain">${p.name_meaning_fa ? `<div class="ex"><h3>اسمش از کجا آمده؟</h3><p>${esc(p.name_meaning_fa)}</p></div>` : ""}<div style="display:grid;gap:12px">${p.in_short_fa ? `<div class="ex big"><h3>در یک جمله</h3><p>${esc(p.in_short_fa)}</p></div>` : ""}${p.boundaries_fa ? `<div class="ex"><h3>چرا ${pYears(p)}؟</h3><p>${esc(p.boundaries_fa)}</p></div>` : ""}</div></section>`;
+  const story = (p.story_fa || []).length ? p.story_fa : (p.overview_fa ? p.overview_fa.split(/\n+/).filter(Boolean).map(x => ({ h: "", p: x })) : []);
+  if (story.length) h += `<details class="story sec" data-fold="st-${p.id}" ${S.folds.has("st-" + p.id) || !S.folds.has("st-closed-" + p.id) ? "open" : ""}><summary><h2>در این دوره چه گذشت؟</h2><span class="c muted small" style="display:inline-flex;gap:6px;align-items:center">${fa(story.length)} بخش ${IC.chev}</span></summary><div class="chapters">${story.map(c => `<section class="chapter">${c.h ? `<h3>${esc(c.h)}</h3>` : ""}<p>${esc(c.p)}</p></section>`).join("")}</div></details>`;
+  // picks
+  h += `<section class="picks sec"><div class="sec-h" style="margin:0"><h2 style="font-size:24px">انتخاب‌های من</h2><span class="meter" aria-label="${fa(pk.length)} از ۵">${[0, 1, 2, 3, 4].map(i => `<i class="${i < pk.length ? "on" : ""}"></i>`).join("")}</span></div>`;
+  const ord = orderOf(p.id);
+  if (pk.length) h += `<div class="list">${pk.map((w, i) => row(w, numLead(w, i, w === nextBook()), (ord && ord.reasons && ord.reasons[w.id]) || "")).join("")}</div>`;
+  if (pk.length >= 2) h += `<div class="prio-box"><div><b>از کدام شروع کنم؟</b><p class="small ink2">${ord ? `این ترتیب را ${ord.by === "claude" ? "Claude" : "قاعده‌ی ساده"} ${ord.at ? "در " + jDate(ord.at) : ""} پیشنهاد داده است.${ord.summary ? " " + esc(ord.summary) : ""}` : "بگذار با معیارهای کیفی، مثل پیش‌نیاز بودن، دروازه‌ی ورود به دوره و شیب دشواری، بهترین ترتیب خواندن را پیشنهاد بدهم."}</p></div><div class="actions"><button class="btn ${ord ? "" : "primary"} sm" data-act="prio" data-p="${p.id}">${IC.star} ${ord ? "دوباره اولویت‌بندی کن" : "اولویت‌بندی کن"}</button>${ord ? `<button class="btn link small" data-act="prio-clear" data-p="${p.id}">برگرد به ترتیب سال</button>` : ""}</div></div>`;
+  h += `<p class="hint">${pk.length >= 4 ? "عالی؛ این‌ها مسیر شما در این دوره‌اند. هر وقت خواستید عوضشان کنید." : `از میان نویسنده‌های پایین ${pk.length ? "چند کتاب دیگر" : "۴ یا ۵ کتاب"} انتخاب کنید. ${IC.star.replace("<svg", '<svg width="13" height="13" style="color:var(--accent);vertical-align:-2px"')} یعنی پیشنهاد ما.`}</p>`;
+  if (!pk.length) h += `<div class="actions"><button class="btn sm" data-act="pick-ours" data-p="${p.id}">${IC.star} پیشنهادهای ما را انتخاب کن</button></div>`;
+  h += `<div class="actions">${!isCur ? `<button class="btn sm quiet" data-act="pin" data-p="${p.id}">مسیرم را از این دوره ادامه می‌دهم</button>` : `<span class="pill sug">دوره‌ی فعلی شما</span>${pin() && pin().id === p.id ? `<button class="btn link small" data-act="unpin">برگرد به ترتیب خودکار</button>` : ""}`}</div></section>`;
+  // authors
+  h += `<section class="sec"><div class="sec-h"><h2>نویسنده‌ها</h2><p>${fa(auth.length)} نویسنده · ${fa(worksOf(p.id).length)} اثر</p></div><div class="authors">${auth.map(a => authorCard(a, p)).join("")}</div></section>`;
+  const orphan = worksOf(p.id).filter(w => !S.aById[w.author_id]);
+  if (orphan.length) h += `<div class="list sec">${orphan.map(w => row(w)).join("")}</div>`;
+  // context
+  const ev = (p.key_events || []).slice().sort((a, b) => a.year - b.year);
+  h += `<section class="sec card" style="padding:4px 18px">`;
+  if (ev.length) h += fold(`ev-${p.id}`, "هم‌زمان در بریتانیا، جهان و ایران", fa(ev.length) + " رویداد", `<ul class="ev">${ev.map(e => `<li class="${e.scope === "iran" ? "iran" : ""}"><span class="y num">${fa(e.year)}</span><span class="d"></span><span>${esc(e.event_fa)}${e.scope === "iran" ? '<span class="ir">ایران</span>' : ""}</span></li>`).join("")}</ul>`);
+  if ((p.companion_books || []).length) h += fold(`cb-${p.id}`, "کتاب همراه برای فهم این دوره", fa(p.companion_books.length), p.companion_books.map(c => `<div class="tr"><b>${esc(c.title_fa || c.title)}</b><span class="s">${esc(c.author || "")}${c.translator ? ` · ترجمه‌ی ${esc(c.translator)}` : ""}${c.publisher ? ` · ${esc(c.publisher)}` : ""}</span>${c.note_fa ? `<span class="s">${esc(c.note_fa)}</span>` : ""}</div>`).join(""));
+  if ((p.glossary || []).length) h += fold(`gl-${p.id}`, "واژه‌هایی که در این دوره می‌بینید", fa(p.glossary.length), `<div class="gl">${p.glossary.map(g => `<div><b>${esc(g.term_fa)}</b> <span class="latin muted">${esc(g.term_en || "")}</span>: ${esc(g.def_fa)}</div>`).join("")}</div>`);
+  if ((p.media || []).length) h += fold(`md-${p.id}`, "شنیدنی", fa(p.media.length), p.media.map(mediaRow).join(""));
+  h += fold(`pn-${p.id}`, "یادداشت من درباره‌ی این دوره", (libPrefs().periodNotes || S.prefs.periodNotes || {})[p.id] ? "نوشته‌اید" : "", `<p class="small muted">وقتی چند کتاب از این دوره خواندید: این دوره در یک جمله چه بود؟ چه چیزی نسبت به دوره‌ی قبل عوض شد؟</p><textarea id="pnote-${p.id}" data-pnote="${p.id}" rows="5">${esc((S.prefs.periodNotes || {})[p.id] || "")}</textarea>`);
+  return h + `</section></div>`;
+}
+function authorCard(a, p) {
+  const ws = (a.works || []).map(id => S.wById[id]).filter(w => w && w.period_id === p.id);
+  worksOf(p.id).filter(w => w.author_id === a.id && !ws.includes(w)).forEach(w => ws.push(w));
+  return `<article class="author"><button class="ah" data-author="${a.id}">${avatar(a.id, "lg")}<span><span class="nm">${esc(a.name_fa)}</span><div class="lf num">${fa(a.life || "")}${a.origin && a.origin !== "England" ? " · " + esc(ORIGIN[a.origin] || a.origin) : ""}</div>${a.tagline_fa ? `<div class="tg">${esc(a.tagline_fa)}</div>` : ""}</span>${IC.chev}</button>
+    ${a.bio_fa ? `<p class="bio">${esc(a.bio_fa)}</p>` : ""}${(a.profile_fa || []).length ? `<div style="padding:0 18px"><button class="btn link small" data-author="${a.id}">زندگی‌نامه‌ی کامل ←</button></div>` : ""}
+    <div class="works">${ws.map(w => workLine(w)).join("")}</div></article>`;
+}
+function workLine(w) {
+  const pk = picked(w.id), nt = noTrans(w);
+  return `<div class="work ${nt ? "mute" : ""}"><button class="wb" data-open="${w.id}"><span class="wt">${esc(w.title_fa)}</span><span class="wm num">${fa(w.year)} · ${FORMS[w.form] || ""}${w.pages_approx ? ` · ${fa(w.pages_approx)} ص` : ""}${w.core ? ` <span class="pill sug">${IC.star} پیشنهاد ما</span>` : ""}${nt ? ' <span class="pill warn">بی‌ترجمه</span>' : w.translation_gate === "only-abridged" ? ' <span class="pill warn">ترجمه‌ی ناقص</span>' : ""}${statusPill(w.id)}</span></button>
+    <button class="pick" data-pick="${w.id}" aria-pressed="${pk}" ${nt && !pk ? "disabled title=\"ترجمه‌ی فارسی ندارد\"" : ""}>${pk ? IC.check + " انتخاب شد" : IC.plus + " انتخاب"}</button></div>`;
+}
+function fold(key, title, count, inner) { return `<details class="fold" data-fold="${key}" ${S.folds.has(key) ? "open" : ""}><summary><span>${title}</span><span class="c">${count} ${IC.chev}</span></summary><div class="in">${inner}</div></details>`; }
+function richText(t) {
+  return String(t || "").split(/\n\s*\n/).map(b => { const lines = b.split("\n"); if (lines.every(l => /^\s*-\s/.test(l))) return `<ul>${lines.map(l => `<li>${inl(l.replace(/^\s*-\s/, ""))}</li>`).join("")}</ul>`; return `<p>${inl(b)}</p>`; }).join("");
+}
+const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
+const mediaRow = m => `<div class="tr">${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>` : esc(m.title)}<span class="s">${{ podcast: "پادکست", video: "ویدیو", lecture: "درس‌گفتار", article: "مقاله" }[m.kind] || ""} · ${m.lang === "fa" ? "فارسی" : "انگلیسی"}</span></div>`;
+
+/* ===== JOURNAL ===== */
+function vJournal() {
+  const tabs = [["books", "کتاب‌های من"], ["stats", "جلسه‌ها و آمار"], ["quotes", "نقل‌قول‌ها"], ["backup", "پشتیبان و منابع"]];
+  return `<div class="wrap ph"><h1>دفترچه</h1><p>هر چه خوانده‌اید و نوشته‌اید، یک‌جا.</p><div class="seg" role="group" style="flex-wrap:wrap;margin:18px 0 6px">${tabs.map(([k, l]) => `<button data-jtab="${k}" aria-pressed="${S.jTab === k}">${l}</button>`).join("")}</div>` + ({ books: jBooks, stats: jStats, quotes: jQuotes, backup: jBackup })[S.jTab]() + `</div>`;
+}
+function jBooks() {
+  const groups = [["reading", "در حال خواندن"], ["want", "بعداً می‌خوانم"], ["done", "خوانده‌ام"], ["paused", "نگه داشته‌ام"], ["dropped", "رها کردم"]];
+  let h = "", any = false;
+  for (const [k, l] of groups) { const ws = S.works.filter(w => st(w.id) === k); if (!ws.length) continue; any = true;
+    h += `<div class="sec" style="margin-top:20px"><div class="sec-h"><h2 style="font-size:22px">${l}</h2><p class="num">${fa(ws.length)}</p></div><div class="list">${ws.map(w => { const b = book(w.id); const meta = [b.started ? "شروع " + jDate(b.started) : "", b.finished ? "پایان " + jDate(b.finished) : "", b.translation ? "ترجمه‌ی " + b.translation : ""].filter(Boolean).join(" · "); return row(w, null, meta || ""); }).join("")}</div></div>`; }
+  return any ? h : `<div class="empty sec">هنوز کتابی را شروع نکرده‌اید.</div>`;
+}
+function jStats() {
+  const ses = Object.values(S.sessions), add = `<button class="btn sm" data-act="manual">${IC.plus} ثبت دستی جلسه</button>`;
+  if (!ses.length) return `<div class="empty sec">هنوز جلسه‌ای ثبت نشده. در صفحه‌ی کتابی که می‌خوانید «شروع جلسه» را بزنید، یا جلسه‌ای را دستی ثبت کنید.<div style="margin-top:12px">${add}</div></div>`;
+  const total = ses.reduce((a, s) => a + minsOf(s), 0), sp = speed();
+  let h = `<div class="kpis sec" style="margin-top:18px"><div class="kpi"><div class="v num">${fmtH(total)}</div><div class="l">ساعت خواندن</div></div><div class="kpi"><div class="v num">${fa(ses.length)}</div><div class="l">جلسه</div></div><div class="kpi"><div class="v num">${sp ? faN(sp) : "—"}</div><div class="l">صفحه در ساعت</div></div></div>`;
+  h += `<div class="card chart"><h3>روزهایی که خواندم</h3><div class="sub">۲۰ هفته‌ی گذشته؛ پررنگ‌تر یعنی بیشتر</div><div class="hm">${heatmap(ses)}</div></div><div class="card chart"><h3>کجا می‌خوانم؟</h3><div class="sub">جمع ساعت‌ها در هر مکان</div>${placeBars(ses)}</div><div class="card chart"><h3>چه ساعتی از روز؟</h3><div class="sub">بر اساس ساعت شروع جلسه</div>${hourBars(ses)}</div>`;
+  const list = Object.entries(S.sessions).sort((a, b) => b[1].start - a[1].start);
+  return h + `<div class="sec"><div class="sec-h"><h2 style="font-size:22px">همه‌ی جلسه‌ها</h2>${add}</div><div class="list">${list.slice(0, 200).map(([id, s]) => sessRow(id, s, true)).join("")}</div></div>`;
+}
+function sessRow(id, s, showBook) { const w = S.wById[s.workId], pg = (s.pageTo || 0) - (s.pageFrom || 0);
+  return `<div class="sess"><span>${showBook ? `<b>${esc(w ? w.title_fa : "؟")}</b><br>` : ""}<span class="m num">${jDate(isoOf(new Date(s.start)))} · ${hm(s.start)} تا ${hm(s.end)} · ${fmtMin(minsOf(s))}${s.place ? " · " + esc(s.place) : ""}${pg > 0 ? ` · ص ${fa(s.pageFrom)}–${fa(s.pageTo)}` : ""}</span>${s.note ? `<br><span class="m">${esc(s.note)}</span>` : ""}</span><button class="btn sm quiet" data-act="edit-sess" data-id="${id}">ویرایش</button></div>`; }
+function heatmap(ses) {
+  const by = {}; ses.forEach(s => { const k = isoOf(new Date(s.start)); by[k] = (by[k] || 0) + minsOf(s); });
+  const weeks = 20, cs = 14, g = 3, lw = 22, th = 18, end = new Date(); end.setHours(12, 0, 0, 0);
+  const rowOf = d => (d.getDay() + 1) % 7, start = new Date(end); start.setDate(end.getDate() - rowOf(end) - (weeks - 1) * 7);
+  const W = lw + weeks * (cs + g), H = th + 7 * (cs + g), max = Math.max(30, ...Object.values(by));
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="تقویم خواندن">`;
+  ["ش", "", "د", "", "چ", "", "ج"].forEach((l, i) => { if (l) s += `<text x="${W - 2}" y="${th + i * (cs + g) + 11}" text-anchor="end">${l}</text>`; });
+  let lm = -1;
+  for (let wk = 0; wk < weeks; wk++) for (let r = 0; r < 7; r++) { const d = new Date(start); d.setDate(start.getDate() + wk * 7 + r); if (d > end) continue;
+    const x = W - lw - (wk + 1) * (cs + g) + g, y = th + r * (cs + g), iso = isoOf(d), m = by[iso] || 0, j = jOf(iso);
+    if (r === 0 && j.jm !== lm) { s += `<text x="${x + cs}" y="11" text-anchor="end">${MONTHS[j.jm - 1]}</text>`; lm = j.jm; }
+    const lvl = m ? Math.min(4, Math.ceil(m / max * 4)) : 0;
+    s += `<rect data-tip="${esc(jDate(iso) + " · " + (m ? fmtMin(m) : "نخواندم"))}" x="${x}" y="${y}" width="${cs}" height="${cs}" rx="3" fill="${lvl ? "var(--accent)" : "var(--sunken)"}" fill-opacity="${lvl ? [0, .3, .52, .76, 1][lvl] : 1}"/>`; }
+  return s + `</svg>`;
+}
+function hbars(rows) {
+  if (!rows.length) return `<div class="empty">مکانی ثبت نشده</div>`;
+  const max = Math.max(...rows.map(r => r.v)), lw = 92, bh = 18, gap = 12, W = 400, vw = 70, H = rows.length * (bh + gap);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img">`;
+  rows.forEach((r, i) => { const y = i * (bh + gap), bw = Math.max(4, (W - lw - vw) * r.v / max);
+    s += `<text class="lbl" x="${W}" y="${y + 13}" text-anchor="end">${esc(r.l)}</text><rect data-tip="${esc(r.l + " · " + fmtMin(r.v))}" x="${W - lw - bw}" y="${y}" width="${bw}" height="${bh}" rx="4" fill="var(--accent)"/><text class="val" x="${W - lw - bw - 6}" y="${y + 13}" text-anchor="end">${fmtH(r.v)} س</text>`; });
+  return s + `</svg>`;
+}
+function placeBars(ses) { const m = {}; ses.forEach(s => { const k = s.place || "نامشخص"; m[k] = (m[k] || 0) + minsOf(s); }); return hbars(Object.entries(m).map(([l, v]) => ({ l, v })).sort((a, b) => b.v - a.v).slice(0, 8)); }
+function hourBars(ses) {
+  const hrs = Array(24).fill(0); ses.forEach(s => { hrs[new Date(s.start).getHours()] += minsOf(s); });
+  const max = Math.max(...hrs, 1), W = 400, base = 120, step = W / 24, bw = 11;
+  let s = `<svg viewBox="0 0 ${W} 142" width="100%" style="max-width:${W}px" role="img"><line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="var(--line-2)"/>`;
+  hrs.forEach((v, h) => { const x = W - (h + 1) * step + (step - bw) / 2, bh = v ? Math.max(4, (base - 8) * v / max) : 0;
+    if (bh) s += `<path d="M${x},${base} v${-(bh - 4)} q0,-4 4,-4 h${bw - 8} q4,0 4,4 v${bh - 4} z" fill="var(--accent)"/>`;
+    s += `<rect data-tip="${esc(`ساعت ${fa(h)} تا ${fa(h + 1)} · ${v ? fmtMin(v) : "نخواندم"}`)}" x="${W - (h + 1) * step}" y="0" width="${step}" height="${base}" fill="transparent"/>`;
+    if (h % 3 === 0) s += `<text x="${x + bw / 2}" y="${base + 16}" text-anchor="middle">${fa(h)}</text>`; });
+  return s + `</svg>`;
+}
+function jQuotes() { const qs = []; S.works.forEach(w => ((book(w.id) || {}).quotes || []).forEach(q => qs.push({ w, q })));
+  return `<div class="sec" style="margin-top:20px">` + (qs.length ? qs.map(({ w, q }) => `<blockquote class="quote">${esc(q.text)}<cite>«${esc(w.title_fa)}»، ${esc(w.author_fa)}${q.page ? ` · صفحه‌ی ${fa(q.page)}` : ""}</cite></blockquote>`).join("") : `<div class="empty">جمله‌هایی که در صفحه‌ی هر کتاب نگه دارید، این‌جا جمع می‌شوند.</div>`) + `</div>`; }
+function jBackup() {
+  const pts = Object.entries(S.portraits);
+  return `<div class="card sec" style="display:grid;gap:12px;margin-top:20px"><h3 style="font-size:16px;font-weight:800">نسخه‌ی پشتیبان</h3><p class="small ink2">${Store.mode === "db" ? "همه‌چیز خصوصی در حساب شما ذخیره می‌شود و روی گوشی و لپ‌تاپ یکی است. این فایل فقط یک نسخه‌ی اضافه است." : "این صفحه الان فقط در همین مرورگر ذخیره می‌کند؛ گاهی پشتیبان بگیرید."}</p>
+    <div class="actions"><button class="btn primary" data-act="export">ذخیره‌ی فایل پشتیبان</button><button class="btn" data-act="export-copy">کپی متن</button></div><textarea id="exp-text" hidden readonly rows="5" style="direction:ltr"></textarea>
+    <label class="f">بازگرداندن از فایل <span class="hint">کتاب‌ها و جلسه‌های داخل فایل اضافه می‌شوند</span><input type="file" id="imp-file" accept=".json,application/json"></label></div>
+    <div class="card sec" style="padding:4px 18px">${fold("credits", "منابع تصویرها", fa(pts.length + S.periods.filter(p => p.mood && p.mood.file).length), `<p class="small muted">تصویرها از ویکی‌مدیا کامنز با مجوز آزاد یا مالکیت عمومی آمده‌اند.</p>${S.periods.filter(p => p.mood && p.mood.file).map(p => `<div class="tr"><b>${esc(p.title_fa)}</b><span class="s">${imgCredit(p.mood)}${p.mood.page ? ` · <a href="${esc(p.mood.page)}" target="_blank" rel="noopener">منبع</a>` : ""}</span></div>`).join("")}${pts.map(([id, x]) => `<div class="tr"><b>${esc((S.aById[id] || {}).name_fa || id)}</b><span class="s">${esc(x.artist || "")} · ${esc(x.license || "")}${x.page ? ` · <a href="${esc(x.page)}" target="_blank" rel="noopener">منبع</a>` : ""}</span></div>`).join("")}`)}</div>`;
+}
+
+/* ===== SHEETS: book, author, libraries ===== */
+function openBook(id) { if (!S.wById[id]) return; S.sheet = { kind: "book", id }; renderSheet(true); const d = $("#sheet"); if (!d.open) d.showModal(); }
+function openAuthor(id) { if (!S.aById[id]) return; S.sheet = { kind: "author", id }; renderSheet(true); const d = $("#sheet"); if (!d.open) d.showModal(); }
+function openLibs() { S.sheet = { kind: "libs" }; renderSheet(true); const d = $("#sheet"); if (!d.open) d.showModal(); }
+function renderSheet(reset) {
+  if (!S.sheet) return; const keep = reset ? 0 : ($("#sheet .sheet-in") || {}).scrollTop || 0;
+  const body = S.sheet.kind === "book" ? sheetBook(S.wById[S.sheet.id]) : S.sheet.kind === "author" ? sheetAuthor(S.aById[S.sheet.id]) : sheetLibs();
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sheet-top"><span class="st" id="sh-title">${esc(body.title)}</span><button class="btn sm quiet" data-act="close-sheet" aria-label="بستن">${IC.x} بستن</button></div><div class="sheet-b">${body.html}</div></div>`;
+  $("#sheet .sheet-in").scrollTop = keep;
+}
+function sheetLibs() {
+  const html = `<div><h2 class="disp" style="font-size:34px">کتابخانه‌ها</h2><p class="ink2 small">هر کشور یک سیر مطالعاتی جدا با همین ساختار دارد: دوره‌ها، نویسنده‌ها و آثار. یادداشت‌ها و جلسه‌هایتان در همه مشترک‌اند.</p></div>
+    <div class="libs">${S.countries.map((c, i) => `<button class="libc" data-lib="${c.id}" aria-disabled="${c.status !== "ready"}"><span class="fl" style="background:${c.color || "var(--pa" + (i % 6) + ")"}">${esc(c.glyph || c.name_fa.replace("ادبیات ", "")[0])}</span><span><b>${esc(c.name_fa)}</b><br><span class="small muted">${c.status === "ready" ? esc(c.blurb_fa || "") : "به‌زودی"}</span></span>${c.id === S.cid ? '<span class="pill done">فعلی</span>' : c.status === "ready" ? IC.chev : '<span class="pill plain">به‌زودی</span>'}</button>`).join("")}</div>`;
+  return { title: "کتابخانه‌ها", html };
+}
+function sheetAuthor(a) {
+  const ws = S.works.filter(w => w.author_id === a.id); const pt = S.portraits[a.id];
+  const html = `<div class="ahero">${avatar(a.id, "xl")}<h2>${esc(a.name_fa)}</h2><span class="latin muted" style="font-size:20px">${esc(a.name_en || "")}</span><span class="small muted num">${fa(a.life || "")}${a.origin ? " · " + esc(ORIGIN[a.origin] || a.origin) : ""}</span>${a.tagline_fa ? `<span class="pill sug" style="font-size:13px">${esc(a.tagline_fa)}</span>` : ""}${pt ? `<span class="cr">تصویر: ${esc(pt.artist || "")} · ${esc(pt.license || "")}</span>` : ""}</div>
+    ${(a.profile_fa || []).length ? `${a.why_fa ? `<p class="ex big" style="margin:0"><span style="font-family:var(--fd);font-size:22px;line-height:1.6">${esc(a.why_fa)}</span></p>` : ""}<div class="profile">${a.profile_fa.map(x => `<section${x.key ? ' class="clue"' : ""}><h3>${esc(x.h)}</h3>${richText(x.p)}</section>`).join("")}</div>` : `${a.bio_fa ? `<section class="bsec"><h3>زندگی</h3><p>${esc(a.bio_fa)}</p></section>` : ""}${a.why_fa ? `<section class="bsec"><h3>چرا مهم است؟</h3><p>${esc(a.why_fa)}</p></section>` : ""}`}
+    <section class="bsec"><h3>آثار در این سیر</h3><div class="author" style="border-radius:18px"><div class="works">${ws.map(workLine).join("")}</div></div></section>`;
+  return { title: a.name_fa, html };
+}
+function sheetBook(w) {
+  const p = S.pById[w.period_id], s = st(w.id), a = S.aById[w.author_id];
+  const facts = [FORMS[w.form], w.pages_approx ? `حدود ${fa(w.pages_approx)} صفحه` : "", w.difficulty ? `خواندن ${DIFF[w.difficulty]}` : ""].filter(Boolean).join(" · ");
+  const themes = (w.themes || []).map(t => THEMES[t]).join("، ");
+  let h = `<header class="bk-h"><span class="e" style="color:${pColor(p)}">${esc(p.title_fa)} · ${fa(w.year)}</span><h2>${esc(w.title_fa)}</h2><span class="te latin">${esc(w.title_en)}</span><span class="small muted">${facts}${themes ? ` · موضوع: ${themes}` : ""}</span>
+    ${a ? `<button class="byline" data-author="${a.id}">${avatar(a.id, "sm")}<span><b>${esc(a.name_fa)}</b> <span class="xs muted">درباره‌ی نویسنده</span></span></button>` : `<span class="ink2">${esc(w.author_fa)}</span>`}</header>${statusBox(w, s)}`;
+  if (w.why_it_matters_fa) h += `<section class="bsec"><h3>چرا این کتاب؟</h3><p>${esc(w.why_it_matters_fa)}</p></section>`;
+  h += `<section class="bsec"><h3>کدام ترجمه را بخرم؟</h3>${transHtml(w)}</section>`;
+  if (w.context_fa || w.iran_link_fa) h += `<section class="bsec"><h3>قبل از خواندن بدانید</h3>${w.context_fa ? `<p>${esc(w.context_fa)}</p>` : ""}${w.iran_link_fa ? `<p style="margin-top:8px"><b>پیوند با ایران:</b> ${esc(w.iran_link_fa)}</p>` : ""}</section>`;
+  if ((w.watch_for_fa || []).length) h += `<section class="bsec"><h3>موقع خواندن به این‌ها دقت کنید</h3><ul>${w.watch_for_fa.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>`;
+  const lk = linksHtml(w); if (lk) h += `<section class="bsec"><h3>با این کتاب‌ها در گفت‌وگوست</h3>${lk}</section>`;
+  if (["reading", "done", "paused"].includes(s)) h += myNotes(w);
+  const ses = sessOf(w.id); if (ses.length) h += `<section class="bsec">${fold("ses-" + w.id, "جلسه‌های این کتاب", fa(ses.length) + " جلسه", `<div class="list">${ses.map(([id, x]) => sessRow(id, x, false)).join("")}</div><div><button class="btn sm" data-act="manual" data-w="${w.id}">${IC.plus} ثبت دستی</button></div>`)}</section>`;
+  const ad = w.adaptations || [], md = w.media || [];
+  if (ad.length || md.length) h += `<section class="bsec">${fold("media-" + w.id, "فیلم، سریال و پادکست", fa(ad.length + md.length) + " مورد", `${ad.map(x => `<div class="tr"><b>${esc(x.title)}${x.year ? ` <span class="muted num">${fa(x.year)}</span>` : ""}</b><span class="s">${{ film: "فیلم", series: "سریال", "tv-film": "فیلم تلویزیونی", "stage-recording": "اجرای تئاتر" }[x.type] || ""}${x.by ? " · " + esc(x.by) : ""}</span>${x.notes_fa ? `<span class="s">${esc(x.notes_fa)}</span>` : ""}</div>`).join("")}${md.map(mediaRow).join("")}`)}</section>`;
+  return { title: w.title_fa, html: h };
+}
+function statusBox(w, s) {
+  const on = S.active && S.active.workId === w.id, b = book(w.id) || {}, pk = picked(w.id);
+  const pickBtn = `<button class="btn ${pk ? "quiet" : ""}" data-pick="${w.id}" ${noTrans(w) && !pk ? "disabled" : ""}>${pk ? IC.check + " در انتخاب‌های من" : IC.plus + " به انتخاب‌هایم اضافه کن"}</button>`;
+  if (!s || s === "want") return `<div class="statusbox"><div class="actions"><button class="btn primary big" data-act="begin" data-w="${w.id}">شروعش می‌کنم</button>${pickBtn}</div><div class="actions small">${s === "want" ? `<span class="pill plain">بعداً می‌خوانم</span><button class="btn link" data-setst="">برداشتن</button>` : `<button class="btn link" data-setst="want">بعداً می‌خوانم</button>`}<button class="btn link" data-setst="done">قبلاً خوانده‌ام</button></div></div>`;
+  if (s === "reading" || s === "paused") return `<div class="statusbox"><div class="small ink2">${s === "paused" ? "این کتاب را نگه داشته‌اید" : "در حال خواندن"}${b.started ? ` · از ${jDate(b.started)}` : ""}</div><div class="actions">${on ? `<button class="btn primary big" data-act="stop">${IC.stop} پایان جلسه</button>` : `<button class="btn primary big" data-act="start" data-w="${w.id}">${IC.play} شروع جلسه</button>`}<button class="btn" data-act="finish" data-w="${w.id}">${IC.check} تمامش کردم</button></div><div class="actions small">${s === "paused" ? `<button class="btn link" data-setst="reading">ادامه می‌دهم</button>` : `<button class="btn link" data-setst="paused">فعلاً نگهش می‌دارم</button>`}<button class="btn link" data-setst="dropped">رهایش کردم</button></div></div>`;
+  if (s === "done") return `<div class="statusbox"><div class="actions"><span class="pill done">${IC.check} خوانده‌ام</span><span class="small ink2">${b.finished ? "تمام شد " + jDate(b.finished) : ""}</span></div><div class="actions small"><button class="btn link" data-act="reread" data-w="${w.id}">دوباره می‌خوانمش</button><button class="btn link" data-setst="">برداشتن علامت</button></div></div>`;
+  return `<div class="statusbox"><div class="actions"><span class="pill plain">${STATUS[s]}</span><button class="btn link" data-setst="reading">دوباره سراغش می‌روم</button></div></div>`;
+}
+function transHtml(w) {
+  const trs = w.translations || [], best = bestTrans(w); let h = "";
+  if (noTrans(w)) return `<div class="rec warn"><span class="k">ترجمه‌ی فارسی کاملی پیدا نکردیم</span><span class="s">${w.substitute_fa ? esc(w.substitute_fa) : (w.adaptations || []).length ? "به‌جایش می‌توانید اقتباس تصویری‌اش را ببینید (پایین همین صفحه)." : "می‌توانید از این کتاب بگذرید."}</span></div>`;
+  if (best) h += `<div class="rec best"><span class="k">پیشنهاد ما</span><span class="v">ترجمه‌ی ${esc(best.translator)}</span>${best.publisher ? `<span class="s">${esc(best.publisher)}${best.year ? " · " + fa(best.year) : ""}</span>` : ""}${best.reason ? `<span class="s">چرا: ${esc(best.reason)}${best.url ? ` <a href="${esc(best.url)}" target="_blank" rel="noopener">منبع</a>` : ""}</span>` : ""}</div>`;
+  else { const full = trs.filter(t => t.complete === true); if (full.length) h += `<div class="rec"><span class="k" style="color:var(--ink-2)">ترجمه‌های کامل موجود</span>${full.slice(0, 3).map(t => `<span class="v" style="font-size:15px">${esc(t.translator)}${t.publisher ? ` <span class="s" style="font-weight:400">(${esc(t.publisher)})</span>` : ""}</span>`).join("")}<span class="s">منبعی برای مقایسه‌ی کیفیت این ترجمه‌ها پیدا نکردیم؛ هر کدام متن کامل است.</span></div>`; }
+  if (w.translation_gate === "only-abridged") h += `<div class="rec warn" style="margin-top:8px"><span class="k">احتیاط</span><span class="s">فقط ترجمه‌های ناقص یا خلاصه پیدا شد.</span></div>`;
+  if (trs.some(t => t.complete === false)) h += `<p class="small muted" style="margin-top:8px">نسخه‌های خلاصه یا کودکانه هم در بازار هست؛ موقع خرید به نام مترجم و تعداد صفحه دقت کنید.</p>`;
+  if (w.translation_note_fa) h += `<p class="small ink2" style="margin-top:8px">${esc(w.translation_note_fa)}</p>`;
+  if (trs.length) h += `<div style="margin-top:8px">${fold("tr-" + w.id, "همه‌ی ترجمه‌ها", fa(trs.length) + " مورد", trs.map(t => `<div class="tr"><b>${esc(t.translator || "مترجم نامشخص")}</b><span class="s">${[t.publisher, t.year ? fa(t.year) : "", t.complete === true ? "متن کامل" : t.complete === false ? "خلاصه یا ساده‌شده" : "کامل بودنش معلوم نیست"].filter(Boolean).map(esc).join(" · ")}</span>${t.notes_fa ? `<span class="s">${esc(t.notes_fa)}</span>` : ""}</div>`).join(""))}</div>`;
+  return h || `<p class="muted">اطلاعاتی درباره‌ی ترجمه‌ها ثبت نشده.</p>`;
+}
+function linksHtml(w) {
+  const items = [];
+  for (const c of S.out[w.id]) { const o = S.wById[c.to]; if (c.type === "same_theme" || c.type === "contrast") { items.push({ o, k: o.year > w.year ? "بعدها با آن گفت‌وگو کرد" : "هم‌موضوع", n: c.note_fa, ord: 2 }); continue; } const first = c.read_first && c.read_first !== w.id; items.push({ o, k: first || o.year < w.year ? "اول این را بخوانید" : "با آن مقایسه کنید", n: c.note_fa, ord: first ? 0 : 1 }); }
+  for (const c of S.inn[w.id]) { const o = S.wById[c.from]; if (c.type === "same_theme" || c.type === "contrast") { items.push({ o, k: "هم‌موضوع", n: c.note_fa, ord: 2 }); continue; } items.push({ o, k: o.year > w.year ? "بعد از این بخوانید" : "پیش‌زمینه", n: c.note_fa, ord: o.year > w.year ? 1 : 0 }); }
+  const seen = new Set(), u = items.filter(i => !seen.has(i.o.id) && seen.add(i.o.id)).sort((a, b) => a.ord - b.ord).slice(0, 6);
+  return u.length ? `<div class="links">${u.map(i => `<button class="lk" data-open="${i.o.id}"><span class="k">${i.k}</span><span class="t">${esc(i.o.title_fa)} <span class="muted xs" style="font-weight:400">${esc(i.o.author_fa)} · ${fa(i.o.year)}</span></span>${i.n ? `<span class="s">${esc(i.n)}</span>` : ""}</button>`).join("")}</div>` : "";
+}
+function stars(name, v) { return `<span class="stars">${[1, 2, 3, 4, 5].map(i => `<button data-star="${name}" data-v="${i}" class="${i <= (v || 0) ? "on" : ""}" aria-label="${fa(i)} از ۵">★</button>`).join("")}</span>`; }
+function datePicker(id, iso) { const t = jOf(todayIso()), j = iso ? jOf(iso) : null, ys = []; for (let y = t.jy; y >= t.jy - 10; y--) ys.push(y);
+  return `<span class="jd" data-jd="${id}"><select aria-label="روز" data-part="d"><option value="">روز</option>${Array.from({ length: 31 }, (_, i) => `<option value="${i + 1}" ${j && j.jd === i + 1 ? "selected" : ""}>${fa(i + 1)}</option>`).join("")}</select><select aria-label="ماه" data-part="m"><option value="">ماه</option>${MONTHS.map((m, i) => `<option value="${i + 1}" ${j && j.jm === i + 1 ? "selected" : ""}>${m}</option>`).join("")}</select><select aria-label="سال" data-part="y"><option value="">سال</option>${ys.map(y => `<option value="${y}" ${j && j.jy === y ? "selected" : ""}>${fa(y)}</option>`).join("")}</select></span>`; }
+function readDate(el) { const g = k => +$(`[data-part="${k}"]`, el).value; const y = g("y"), m = g("m"), d = g("d"); if (!y || !m || !d) return ""; return isoFromJ(y, m, Math.min(d, J.mlen(y, m))); }
+function myNotes(w) {
+  const b = book(w.id) || {}, n = b.notes || {};
+  let h = `<section class="bsec" id="my-notes"><h3>یادداشت‌های من</h3><p class="xs muted" style="margin:-4px 0 12px">خودکار ذخیره می‌شود.</p><div style="display:grid;gap:16px">
+    <div class="g2"><label class="f">کدام ترجمه را می‌خوانید؟<input type="text" id="tr-used" list="trl" value="${esc(b.translation || "")}" placeholder="نام مترجم"><datalist id="trl">${(w.translations || []).map(t => `<option value="${esc(t.translator || "")}">`).join("")}</datalist></label><label class="f">نمره‌ی ترجمه ${stars("trRating", b.trRating)}</label></div>
+    ${QUESTIONS.map(([k, q]) => `<label class="f">${q}<textarea id="q-${k}" data-note="${k}" rows="3">${esc(n[k] || "")}</textarea></label>`).join("")}
+    <label class="f">نمره‌ی من به کتاب ${stars("rating", b.rating)}</label></div></section>`;
+  h += `<section class="bsec">${fold("q-" + w.id, "جمله‌هایی که می‌خواهم نگه دارم", fa((b.quotes || []).length), `<textarea id="new-quote" rows="2" placeholder="جمله را این‌جا بنویسید"></textarea><div class="actions"><input type="number" id="new-quote-p" placeholder="صفحه" style="width:100px"><button class="btn" data-act="add-quote">افزودن</button></div><div class="items">${(b.quotes || []).map((q, i) => `<div><span>${esc(q.text)}${q.page ? ` <span class="muted xs">ص ${fa(q.page)}</span>` : ""}</span><button class="btn sm quiet" data-act="del-quote" data-i="${i}" aria-label="حذف">${IC.x}</button></div>`).join("")}</div>`)}
+    ${fold("c-" + w.id, "شخصیت‌ها", fa((b.characters || []).length), `<p class="small muted">برای رمان‌های پرشخصیت: اسم و یک توضیح کوتاه.</p><div class="g2"><input type="text" id="new-char" placeholder="اسم"><input type="text" id="new-char-n" placeholder="کیست؟"></div><div><button class="btn" data-act="add-char">افزودن</button></div><div class="items">${(b.characters || []).map((c, i) => `<div><span><b>${esc(c.name)}</b>${c.note ? "، " + esc(c.note) : ""}</span><button class="btn sm quiet" data-act="del-char" data-i="${i}" aria-label="حذف">${IC.x}</button></div>`).join("")}</div>`)}
+    ${fold("d-" + w.id, "تاریخ‌ها و تعداد صفحه", "", `<div class="g2"><label class="f">شروع ${datePicker("started", b.started)}</label><label class="f">پایان ${datePicker("finished", b.finished)}</label></div><label class="f">تعداد صفحه‌های نسخه‌ی من <span class="hint">برای محاسبه‌ی پیشرفت</span><input type="number" id="pages-own" min="1" value="${esc(b.pages || "")}" placeholder="${fa(w.pages_approx || "")}"></label>`)}
+    ${(w.adaptations || []).length ? fold("f-" + w.id, "بعد از دیدن فیلم", b.filmNote ? "نوشته‌اید" : "", `<label class="f">کدام اقتباس را دیدید و با کتاب چه فرقی داشت؟<textarea id="film-note" data-film rows="3">${esc(b.filmNote || "")}</textarea></label>`) : ""}</section>`;
+  return h;
+}
+
+/* ===== timer & modals ===== */
+let tick = null;
+function renderTimer() {
+  const bar = $("#timerbar"), a = S.active;
+  if (!a || !S.wById[a.workId]) { bar.hidden = true; clearInterval(tick); tick = null; return; }
+  const w = S.wById[a.workId];
+  bar.innerHTML = `<span class="live" aria-hidden="true"></span><span class="tt"><span style="opacity:.75">در حال خواندن${a.place ? " · " + esc(a.place) : ""}</span><b>${esc(w.title_fa)}</b></span><span class="clock"></span><button class="btn sm" data-act="stop">${IC.stop} پایان</button>`;
+  const up = () => { const s = Math.floor((Date.now() - a.start) / 1000), c = $(".clock", bar); if (c) c.textContent = fa(`${s >= 3600 ? Math.floor(s / 3600) + ":" : ""}${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`); };
+  bar.hidden = false; up(); clearInterval(tick); tick = setInterval(up, 1000);
+}
+const allPlaces = () => [...PLACES, ...(S.prefs.places || [])];
+const placeChips = sel => `<div class="chips" id="place-chips">${allPlaces().map(p => `<button type="button" class="chip" data-place="${esc(p)}" aria-pressed="${p === sel}">${esc(p)}</button>`).join("")}<button type="button" class="chip" data-act="add-place">+ جای دیگر</button></div>`;
+function modal(html, flow, data = {}) { const m = $("#modal"); m.innerHTML = `<form class="modal-in" method="dialog">${html}</form>`; m.dataset.flow = flow; Object.assign(m.dataset, data); if (!m.open) m.showModal(); }
+const closeModal = () => { const m = $("#modal"); if (m.open) m.close(); };
+function startFlow(wid) { if (S.active) { toast("یک جلسه‌ی باز دارید؛ اول آن را تمام کنید."); return; } const w = S.wById[wid], lp = lastPage(wid);
+  modal(`<h3>شروع جلسه‌ی خواندن</h3><p class="ink2" style="margin-top:-8px">«${esc(w.title_fa)}»</p><div style="display:grid;gap:6px"><span style="font-weight:700;font-size:14px">کجا هستید؟</span>${placeChips(S.prefs.lastPlace || "")}</div><label class="f">از صفحه‌ی <span class="hint">اختیاری</span><input type="number" id="m-from" inputmode="numeric" min="0" value="${lp || ""}"></label><div class="modal-f"><button type="button" class="btn quiet" data-act="close-modal">انصراف</button><button type="submit" class="btn primary">${IC.play} شروع</button></div>`, "start", { w: wid }); }
+function stopFlow() { const a = S.active; if (!a) return; const w = S.wById[a.workId];
+  modal(`<h3>پایان جلسه</h3><p class="ink2 num" style="margin-top:-8px">«${esc(w.title_fa)}» · ${fmtMin((Date.now() - a.start) / 60000)}</p><label class="f">تا صفحه‌ی <span class="hint">برای دیدن پیشرفت</span><input type="number" id="m-to" inputmode="numeric" min="0"></label><label class="f">یادداشت کوتاه <span class="hint">اختیاری</span><input type="text" id="m-note" placeholder="مثلاً: پرده‌ی دوم تمام شد"></label><div class="modal-f"><button type="button" class="btn danger" data-act="discard">ثبت نکن</button><span style="flex:1"></span><button type="button" class="btn quiet" data-act="close-modal">ادامه می‌دهم</button><button type="submit" class="btn primary">ثبت جلسه</button></div>`, "stop"); }
+function manualFlow(wid, sid) {
+  const ex = sid ? S.sessions[sid] : null;
+  const opts = (wid || ex) ? [S.wById[ex ? ex.workId : wid]] : S.works.filter(w => ["reading", "paused", "done", "want"].includes(st(w.id)));
+  if (!opts.length || !opts[0]) { toast("اول یک کتاب را شروع کنید."); return; }
+  const sd = ex ? new Date(ex.start) : null, ed = ex ? new Date(ex.end) : null;
+  modal(`<h3>${ex ? "ویرایش جلسه" : "ثبت دستی جلسه"}</h3><label class="f">کتاب<select id="m-w">${opts.map(w => `<option value="${w.id}">${esc(w.title_fa)}</option>`).join("")}</select></label><label class="f">تاریخ ${datePicker("m-date", ex ? isoOf(sd) : todayIso())}</label><div class="g2"><label class="f">از ساعت<input type="time" id="m-st" value="${sd ? pad(sd.getHours()) + ":" + pad(sd.getMinutes()) : ""}"></label><label class="f">تا ساعت<input type="time" id="m-en" value="${ed ? pad(ed.getHours()) + ":" + pad(ed.getMinutes()) : ""}"></label></div><div style="display:grid;gap:6px"><span style="font-weight:700;font-size:14px">کجا؟</span>${placeChips(ex ? ex.place : S.prefs.lastPlace || "")}</div><div class="g2"><label class="f">از صفحه<input type="number" id="m-from" value="${ex && ex.pageFrom ? ex.pageFrom : ""}"></label><label class="f">تا صفحه<input type="number" id="m-to" value="${ex && ex.pageTo ? ex.pageTo : ""}"></label></div><label class="f">یادداشت<input type="text" id="m-note" value="${esc(ex ? ex.note || "" : "")}"></label><p id="m-err" style="color:var(--bad);font-size:13.5px" hidden></p><div class="modal-f">${ex ? `<button type="button" class="btn danger" data-act="del-sess" data-id="${sid}">حذف</button><span style="flex:1"></span>` : ""}<button type="button" class="btn quiet" data-act="close-modal">انصراف</button><button type="submit" class="btn primary">ذخیره</button></div>`, "manual", { sid: sid || "" });
+}
+function finishFlow(wid) { const w = S.wById[wid]; modal(`<h3>«${esc(w.title_fa)}» تمام شد؟</h3><p class="ink2">تاریخ پایان امروز ثبت می‌شود و بعدش چهار سؤال کوتاه را می‌بینید.</p><div class="modal-f"><button type="button" class="btn quiet" data-act="close-modal">هنوز نه</button><button type="submit" class="btn primary">${IC.check} بله، تمامش کردم</button></div>`, "finish", { w: wid }); }
+const selPlace = () => { const b = $("#place-chips [aria-pressed=true]"); return b ? b.dataset.place : ""; };
+function onSubmit(e) {
+  e.preventDefault(); const m = $("#modal"), f = m.dataset.flow;
+  if (f === "start") { const wid = m.dataset.w, place = selPlace(); setActive({ kind: "active", workId: wid, start: Date.now(), place, pageFrom: +$("#m-from").value || 0 }); if (place) savePrefs({ lastPlace: place }); if (st(wid) !== "reading") saveBook(wid, { status: "reading", started: (book(wid) || {}).started || todayIso() }); closeModal(); changed(); toast("جلسه شروع شد. خواندن خوش!"); }
+  if (f === "stop") { const a = S.active, end = Date.now(); if (end - a.start < 60000) { setActive(null); closeModal(); changed(); toast("کمتر از یک دقیقه بود؛ ثبت نشد."); return; }
+    const id = "s-" + uid(); S.sessions[id] = { kind: "session", workId: a.workId, start: a.start, end, place: a.place || "", pageFrom: a.pageFrom || 0, pageTo: +$("#m-to").value || 0, note: $("#m-note").value.trim() }; Store.write(id, S.sessions[id]); setActive(null); closeModal(); changed(); toast("ثبت شد: " + fmtMin((end - a.start) / 60000)); }
+  if (f === "manual") { const err = $("#m-err"), wid = $("#m-w").value, iso = readDate($('[data-jd="m-date"]')), a = $("#m-st").value, b = $("#m-en").value;
+    if (!iso || !a || !b) { err.textContent = "تاریخ و ساعت شروع و پایان را کامل کنید."; err.hidden = false; return; }
+    const [y, mo, d] = iso.split("-").map(Number), [sh, sm] = a.split(":").map(Number), [eh, em] = b.split(":").map(Number);
+    const start = new Date(y, mo - 1, d, sh, sm).getTime(); let end = new Date(y, mo - 1, d, eh, em).getTime(); if (end <= start) end += 864e5;
+    if (end - start > 16 * 36e5) { err.textContent = "این جلسه بیشتر از ۱۶ ساعت شد؛ ساعت‌ها را بررسی کنید."; err.hidden = false; return; }
+    const id = m.dataset.sid || "s-" + uid(); S.sessions[id] = { kind: "session", workId: wid, start, end, place: selPlace(), pageFrom: +$("#m-from").value || 0, pageTo: +$("#m-to").value || 0, note: $("#m-note").value.trim() }; Store.write(id, S.sessions[id]);
+    if (!st(wid) || st(wid) === "want") saveBook(wid, { status: "reading", started: iso }); closeModal(); changed(); toast("جلسه ذخیره شد."); }
+  if (f === "prio") { runPrio(m.dataset.p); return; }
+  if (f === "finish") { const wid = m.dataset.w; if (S.active && S.active.workId === wid) setActive(null); saveBook(wid, { status: "done", finished: todayIso() }); closeModal(); openBook(wid); changed(); setTimeout(() => { const n = $("#my-notes"); if (n) n.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80); toast("تبریک! حالا چهار سؤال."); }
+}
+
+/* ===== prioritise picks ===== */
+const CRITERIA = [
+  ["پیش‌نیاز و گفت‌وگو", "اگر کتابی به کتاب دیگر جواب می‌دهد، هجوش می‌کند یا از آن الهام گرفته، اول اصل را بخوان تا گفت‌وگو را بشنوی."],
+  ["دروازه‌ی ورود", "اثری که روشن‌ترین تصویر از حال‌وهوای دوره را می‌دهد و فهم بقیه را آسان‌تر می‌کند، زودتر بیاید."],
+  ["شیب ملایم دشواری", "اول با زبان و قراردادهای دوره در اثری روان‌تر آشنا شو، بعد سراغ اثر سنگین‌تر برو."],
+  ["پیوستگی موضوع", "کتاب‌هایی که درباره‌ی یک مسئله‌اند، مثل قدرت، جاه‌طلبی یا جایگاه زن، نزدیک هم بیایند تا مقایسه زنده بماند."],
+  ["ریتم و تنوع حال", "تاریک و روشن، سنگین و سبک، تراژدی و کمدی یک‌درمیان بیایند تا خسته نشوی."],
+  ["تحول در زمان", "وقتی دیدن تغییر یک نویسنده یا دوره مهم است، ترتیب تاریخی نگه داشته شود."]
+];
+let prioCtl = null;
+function prioFlow(pid) {
+  const p = S.pById[pid], pk = picksOf(pid);
+  modal(`<h3>از کدام شروع کنم؟</h3><p class="ink2 small" style="margin-top:-8px">${fa(pk.length)} کتاب انتخاب‌شده در «${esc(p.title_fa)}» با این معیارها مرتب می‌شوند:</p>
+    <ol class="crit">${CRITERIA.map((c, i) => `<li><span class="n">${fa(i + 1)}</span><span><b>${c[0]}</b>${c[1]}</span></li>`).join("")}</ol>
+    <label class="f">چیزی که بهتر است بدانم؟ <span class="hint">اختیاری؛ مثلاً «فعلاً حوصله‌ی تراژدی سنگین ندارم» یا «می‌خواهم با چیزی کوتاه شروع کنم»</span><input type="text" id="prio-note"></label>
+    <div id="prio-out"></div>
+    <div class="modal-f" id="prio-f"><button type="button" class="btn quiet" data-act="close-modal">بستن</button><button type="submit" class="btn primary">${IC.star} اولویت‌بندی کن</button></div>`, "prio", { p: pid });
+}
+function prioPrompt(pid, note) {
+  const p = S.pById[pid], pk = picksOf(pid), ids = new Set(pk.map(w => w.id));
+  const doneHere = worksOf(pid).filter(w => st(w.id) === "done").map(w => w.title_fa);
+  const books = pk.map(w => ({
+    id: w.id, title: w.title_fa, author: w.author_fa, year: w.year, form: FORMS[w.form] || w.form, pages: w.pages_approx || null,
+    difficulty: DIFF[w.difficulty] || "", mood: w.mood_tags || [], themes: (w.themes || []).map(t => THEMES[t]),
+    why: (w.why_it_matters_fa || "").slice(0, 400), context: (w.context_fa || "").slice(0, 400),
+    links_in_list: [...(S.out[w.id] || []).filter(c => ids.has(c.to)).map(c => ({ to: c.to, type: c.type, read_first: c.read_first || null, note: (c.note_fa || "").slice(0, 200) }))],
+    my_status: STATUS[st(w.id)] || "هنوز شروع نکرده"
+  }));
+  return `تو مشاور ادبی یک خواننده‌ی فارسی‌زبان هستی که ادبیات انگلیس را دوره به دوره با ترجمه‌ی فارسی می‌خواند. او برای دوره‌ی «${p.title_fa}» (${p.range[0]} تا ${p.range[1]}) این کتاب‌ها را انتخاب کرده و می‌خواهد بداند به چه ترتیبی بخواند.
+
+درباره‌ی دوره: ${p.in_short_fa || ""}
+فصل‌های روایت دوره: ${(p.story_fa || []).map(x => x.h).join("؛ ")}
+کتاب‌هایی از این دوره که قبلاً خوانده: ${doneHere.length ? doneHere.join("، ") : "هیچ"}
+${note ? "یادداشت خواننده درباره‌ی حال فعلی‌اش: " + note : ""}
+
+کتاب‌های انتخاب‌شده (JSON):
+${JSON.stringify(books, null, 1)}
+
+با این معیارهای کیفی و به همین ترتیب اهمیت، بهترین ترتیب خواندن را پیشنهاد بده:
+${CRITERIA.map((c, i) => `${i + 1}. ${c[0]}: ${c[1]}`).join("\n")}
+کتابی که «در حال خواندن» است اول بیاید. کتاب‌های «خوانده‌ام» آخر بیایند (برای دوباره‌خوانی).
+
+برای هر کتاب یک دلیل کوتاه و مشخص (یک یا دو جمله، فارسی روان و ساده، بدون لو دادن داستان) بنویس که بگوید چرا در این جایگاه است و موقع رسیدن به آن به چه چیزی توجه کند. یک جمله‌ی کلی هم بنویس که منطق کل ترتیب را بگوید.
+
+فقط و فقط یک JSON با این شکل برگردان:
+{"order":[{"id":"<id کتاب>","reason":"..."}],"summary":"..."}
+همه‌ی id ها دقیقاً از فهرست بالا باشند و هر کدام فقط یک بار.`;
+}
+function ruleOrder(pid) {
+  const pk = picksOf(pid).slice().sort((a, b) => a.year - b.year), ids = new Set(pk.map(w => w.id)), before = {};
+  pk.forEach(w => before[w.id] = new Set());
+  pk.forEach(w => (S.out[w.id] || []).forEach(c => { if (ids.has(c.to) && c.read_first) { const first = c.read_first, other = first === w.id ? c.to : w.id; if (ids.has(first) && first !== other) before[other].add(first); } }));
+  const rank = w => (st(w.id) === "reading" ? -10 : st(w.id) === "done" ? 10 : 0) + (w.difficulty || 2) * 0.5 + (w.pages_approx || 200) / 600;
+  const out = [], left = pk.slice();
+  while (left.length) { left.sort((a, b) => rank(a) - rank(b) || a.year - b.year); const i = left.findIndex(w => [...before[w.id]].every(x => out.some(o => o.id === x))); out.push(left.splice(i >= 0 ? i : 0, 1)[0]); }
+  return { ids: out.map(w => w.id), reasons: Object.fromEntries(out.map(w => [w.id, before[w.id].size ? `بعد از «${[...before[w.id]].map(x => S.wById[x].title_fa).join("» و «")}»، چون با آن در گفت‌وگوست.` : st(w.id) === "reading" ? "همین حالا در حال خواندنش هستید." : `خواندن ${DIFF[w.difficulty] || "متوسط"}${w.pages_approx ? "، حدود " + fa(w.pages_approx) + " صفحه" : ""}.`])), summary: "ترتیب ساده: اول پیش‌نیازها، بعد از روان‌تر و کوتاه‌تر به سنگین‌تر.", by: "rule" };
+}
+async function runPrio(pid) {
+  const out = $("#prio-out"), f = $("#prio-f"), note = ($("#prio-note") || {}).value || "";
+  const show = res => {
+    S.prioResult = { pid, ...res, at: todayIso() };
+    out.innerHTML = `<div class="prio-res">${res.summary ? `<p class="ex" style="padding:12px 14px;margin:0">${esc(res.summary)}</p>` : ""}${res.ids.map((id, i) => `<div class="it"><span class="n next">${fa(i + 1)}</span><div><b>${esc(S.wById[id].title_fa)}</b><span>${esc(res.reasons[id] || "")}</span></div></div>`).join("")}${res.by === "rule" ? `<p class="xs muted">این ترتیب با قاعده‌ای ساده ساخته شد: اول پیش‌نیازها، بعد از روان‌تر به سنگین‌تر.</p>` : ""}</div>`;
+    f.innerHTML = `<button type="button" class="btn quiet" data-act="close-modal">بستن</button><button type="button" class="btn primary" data-act="prio-save">${IC.check} همین ترتیب را نگه دار</button>`;
+  };
+  const sample = window.claude && window.claude.use ? await window.claude.use("sample") : null;
+  if (!sample) { show(ruleOrder(pid)); return; }
+  prioCtl = new AbortController();
+  out.innerHTML = `<div class="thinking"><span class="live"></span> Claude دارد کتاب‌ها را می‌سنجد… معمولاً کمتر از یک دقیقه طول می‌کشد.</div>`;
+  f.innerHTML = `<button type="button" class="btn quiet" data-act="prio-stop">توقف</button>`;
+  try {
+    const r = await sample.json(prioPrompt(pid, note.trim()), { signal: prioCtl.signal, cache: false });
+    const valid = new Set(picksOf(pid).map(w => w.id)), ids = [], reasons = {};
+    (r && Array.isArray(r.order) ? r.order : []).forEach(x => { const id = String(x && x.id || ""); if (valid.has(id) && !ids.includes(id)) { ids.push(id); reasons[id] = String(x.reason || "").slice(0, 500); } });
+    valid.forEach(id => { if (!ids.includes(id)) ids.push(id); });
+    if (!ids.length) throw { code: "invalid_json" };
+    show({ ids, reasons, summary: String((r && r.summary) || "").slice(0, 400), by: "claude" });
+  } catch (e) {
+    if (e && e.code === "cancelled") { out.innerHTML = ""; f.innerHTML = `<button type="button" class="btn quiet" data-act="close-modal">بستن</button><button type="submit" class="btn primary">${IC.star} اولویت‌بندی کن</button>`; return; }
+    if (e && ["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "capability_removed"].includes(e.code)) { show(ruleOrder(pid)); return; }
+    out.innerHTML = `<p class="small" style="color:var(--bad)">${e && e.code === "rate_limited" ? "فعلاً درخواست‌ها زیاد شده؛ کمی بعد دوباره امتحان کنید." : "پاسخ کامل نرسید؛ دوباره امتحان کنید."}</p>`;
+    f.innerHTML = `<button type="button" class="btn quiet" data-act="close-modal">بستن</button><button type="submit" class="btn primary">دوباره امتحان کن</button>`;
+  }
+}
+
+/* ===== backup ===== */
+const backup = () => JSON.stringify({ app: "siir-motaleati", version: 1, exportedAt: new Date().toISOString(), docs: allDocs() }, null, 1);
+async function doExport() { if (HOSTED) { try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([backup()], { type: "application/json" })); a.download = `siir-motaleati-${todayIso()}.json`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); toast("فایل پشتیبان ذخیره شد."); } catch (e) { showExp(); } return; } try { const dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null; if (!dl) throw {}; await dl.save({ filename: `siir-motaleati-${todayIso()}.json`, data: backup() }); toast("فایل ذخیره شد."); } catch (e) { if (e && e.code === "declined") return; showExp(); toast("ذخیره‌ی فایل در دسترس نیست؛ متن را کپی کنید."); } }
+function showExp() { const t = $("#exp-text"); if (t) { t.hidden = false; t.value = backup(); t.select(); } }
+async function doImport(file) { try { const d = JSON.parse(await file.text()); if (!d || !d.docs) throw 0; let n = 0;
+  for (const [id, x] of Object.entries(d.docs)) { if (!x || typeof x !== "object") continue; if (x.kind === "book" && x.workId) { S.books[x.workId] = x; Store.write("b-" + x.workId, x); n++; } else if (x.kind === "session" && /^s-[\w-]+$/.test(id)) { S.sessions[id] = x; Store.write(id, x); n++; } else if (id === "prefs") { S.prefs = Object.assign({}, S.prefs, x); Store.write("prefs", S.prefs); } }
+  changed(); toast(`${fa(n)} مورد بازگردانده شد.`); } catch (e) { toast("این فایل پشتیبان معتبر نیست."); } }
+
+/* ===== events ===== */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, summary"); if (!t) return; const ds = t.dataset;
+  if (t.tagName === "SUMMARY") { const det = t.parentElement, k = det.dataset.fold; if (k) setTimeout(() => { det.open ? S.folds.add(k) : S.folds.delete(k); if (k.startsWith("st-")) { const c = "st-closed-" + k.slice(3); det.open ? S.folds.delete(c) : S.folds.add(c); } }, 0); return; }
+  if (ds.view) return go(ds.view);
+  if (ds.period) { if ($("#sheet").open) $("#sheet").close(); return openPeriod(ds.period); }
+  if (ds.open && !ds.act) return openBook(ds.open);
+  if (ds.author) return openAuthor(ds.author);
+  if (ds.pick) { const v = !picked(ds.pick); saveBook(ds.pick, { picked: v }); changed(); if (v) { const n = picksOf(S.wById[ds.pick].period_id).length; toast(n >= 5 ? `${fa(n)} کتاب انتخاب کرده‌اید؛ برای این دوره کافی است.` : `اضافه شد · ${fa(n)} از ۵`); } return; }
+  if (ds.lib) { const c = S.countries.find(x => x.id === ds.lib); if (!c || c.status !== "ready") { toast("این کتابخانه هنوز آماده نیست."); return; } if (c.id !== S.cid) { savePrefs({ country: c.id }); loadCountry(c.id).then(() => { $("#sheet").close(); go("today"); }); } else $("#sheet").close(); return; }
+  if (ds.pmode) { S.pathMode = ds.pmode; render(); return; }
+  if (ds.theme) { S.theme = ds.theme; render(); return; }
+  if (ds.jtab) { S.jTab = ds.jtab; render(); return; }
+  if (ds.mood) { S.mood = S.mood === ds.mood ? null : ds.mood; render(); return; }
+  if (ds.setst !== undefined && S.sheet && S.sheet.kind === "book") { const w = S.sheet.id, v = ds.setst, b = book(w) || {}; const p = { status: v }; if (v === "done" && !b.finished) p.finished = todayIso(); if (v === "reading" && !b.started) p.started = todayIso(); saveBook(w, p); changed(); return; }
+  if (ds.star) { const b = book(S.sheet.id) || {}, v = +ds.v; saveBook(S.sheet.id, { [ds.star]: b[ds.star] === v ? 0 : v }); renderSheet(); return; }
+  if (ds.place !== undefined && !ds.act) { $$("#place-chips [data-place]").forEach(x => x.setAttribute("aria-pressed", x === t ? "true" : "false")); return; }
+  const act = ds.act, W = S.sheet && S.sheet.id; if (!act) return;
+  switch (act) {
+    case "close-sheet": $("#sheet").close(); break;
+    case "close-modal": closeModal(); break;
+    case "back": S.periodView = null; S.view = "path"; render(); window.scrollTo({ top: 0 }); break;
+    case "libs": openLibs(); break;
+    case "begin": saveBook(ds.w, { status: "reading", started: (book(ds.w) || {}).started || todayIso() }); changed(); toast("به «در حال خواندن» اضافه شد."); break;
+    case "start": startFlow(ds.w); break;
+    case "stop": stopFlow(); break;
+    case "finish": finishFlow(ds.w); break;
+    case "discard": setActive(null); closeModal(); changed(); toast("جلسه ثبت نشد."); break;
+    case "manual": manualFlow(ds.w || ($("#sheet").open && S.sheet.kind === "book" ? W : null)); break;
+    case "edit-sess": manualFlow(null, ds.id); break;
+    case "del-sess": if (t.dataset.c) { delete S.sessions[ds.id]; Store.write(ds.id, null); closeModal(); changed(); toast("جلسه حذف شد."); } else { t.dataset.c = 1; t.textContent = "مطمئنید؟ دوباره بزنید"; } break;
+    case "add-place": if (!$("#new-place")) { $("#place-chips").insertAdjacentHTML("beforeend", `<span class="actions" style="gap:4px"><input type="text" id="new-place" placeholder="نام جا" style="width:120px"><button type="button" class="btn sm" data-act="save-place">افزودن</button></span>`); $("#new-place").focus(); } break;
+    case "save-place": { const v = ($("#new-place").value || "").trim(); if (!v) return; savePrefs({ places: [...(S.prefs.places || []).filter(x => x !== v), v] }); $("#place-chips").outerHTML = placeChips(v); break; }
+    case "add-quote": { const x = $("#new-quote").value.trim(); if (!x) return; const b = book(W) || {}; saveBook(W, { quotes: [...(b.quotes || []), { text: x, page: +$("#new-quote-p").value || 0 }] }); S.folds.add("q-" + W); renderSheet(); toast("نگه داشته شد."); break; }
+    case "del-quote": { const q = (book(W).quotes || []).slice(); q.splice(+ds.i, 1); saveBook(W, { quotes: q }); renderSheet(); break; }
+    case "add-char": { const nm = $("#new-char").value.trim(); if (!nm) return; const b = book(W) || {}; saveBook(W, { characters: [...(b.characters || []), { name: nm, note: $("#new-char-n").value.trim() }] }); S.folds.add("c-" + W); renderSheet(); break; }
+    case "del-char": { const c = (book(W).characters || []).slice(); c.splice(+ds.i, 1); saveBook(W, { characters: c }); renderSheet(); break; }
+    case "onb-next": S.onbStep = Math.min(3, S.onbStep + 1); render(); break;
+    case "onb-back": S.onbStep = Math.max(1, S.onbStep - 1); render(); break;
+    case "onb-start": S.onbRead.forEach(i => saveBook(i, { status: "done" })); saveLib({ pinPeriod: { id: ds.p, at: todayIso() } }); savePrefs({ onboarded: true }); openPeriod(ds.p); toast("حالا ۴ یا ۵ کتاب از نویسنده‌های این دوره انتخاب کنید."); break;
+    case "pick-ours": coreOf(ds.p).forEach(w => { if (!picked(w.id)) saveBook(w.id, { picked: true }); }); changed(); toast("پیشنهادهای ما انتخاب شدند؛ هر وقت خواستید عوضشان کنید."); break;
+    case "prio": prioFlow(ds.p); break;
+    case "prio-stop": if (prioCtl) prioCtl.abort(); break;
+    case "prio-save": { const r = S.prioResult; if (!r) break; const order = Object.assign({}, libPrefs().order); order[r.pid] = { ids: r.ids, reasons: r.reasons, summary: r.summary, by: r.by, at: r.at }; saveLib({ order }); closeModal(); changed(); toast("ترتیب تازه ذخیره شد."); break; }
+    case "prio-clear": { const order = Object.assign({}, libPrefs().order); delete order[ds.p]; saveLib({ order }); changed(); break; }
+    case "pin": saveLib({ pinPeriod: { id: ds.p, at: todayIso() } }); render(); toast("از این دوره ادامه می‌دهید."); break;
+    case "unpin": saveLib({ pinPeriod: null }); render(); break;
+    case "reread": saveBook(ds.w, { status: "reading", started: todayIso(), finished: "", rereads: ((book(ds.w) || {}).rereads || 0) + 1 }); changed(); toast("دوباره‌خوانی شروع شد. یادداشت‌های قبلی سر جایشان است."); break;
+    case "reflect": openBook(ds.w); setTimeout(() => { const n = $("#my-notes"); if (n) n.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80); break;
+    case "reflect-skip": saveBook(ds.w, { reflectDismissed: true }); render(); break;
+    case "export": doExport(); break;
+    case "export-copy": showExp(); try { navigator.clipboard.writeText(backup()).then(() => toast("کپی شد."), () => toast("متن را انتخاب و کپی کنید.")); } catch (er) { toast("متن را انتخاب و کپی کنید."); } break;
+  }
+});
+document.addEventListener("submit", e => { if (e.target.closest("#modal")) onSubmit(e); });
+document.addEventListener("input", e => {
+  const t = e.target, W = S.sheet && S.sheet.id;
+  if (t.dataset.note) { const b = book(W) || {}; saveBook(W, { notes: Object.assign({}, b.notes, { [t.dataset.note]: t.value }) }, 800); return; }
+  if ("film" in t.dataset) { saveBook(W, { filmNote: t.value }, 800); return; }
+  if (t.id === "tr-used") { saveBook(W, { translation: t.value }, 800); return; }
+  if (t.id === "pages-own") { saveBook(W, { pages: +t.value || 0 }, 800); return; }
+  if (t.dataset.pnote) { savePrefs({ periodNotes: Object.assign({}, S.prefs.periodNotes, { [t.dataset.pnote]: t.value }) }, 800); return; }
+});
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.onbread) { t.checked ? S.onbRead.add(t.dataset.onbread) : S.onbRead.delete(t.dataset.onbread); return; }
+  const jd = t.closest("[data-jd]"); if (jd && $("#sheet").contains(jd)) { const iso = readDate(jd), empty = !$$("select", jd).some(s => s.value); if (iso || empty) saveBook(S.sheet.id, { [jd.dataset.jd]: iso }); return; }
+  if (t.id === "imp-file" && t.files[0]) doImport(t.files[0]);
+});
+$("#sheet").addEventListener("click", e => { if (e.target === $("#sheet")) $("#sheet").close(); });
+$("#sheet").addEventListener("close", () => { S.sheet = null; });
+$("#modal").addEventListener("click", e => { if (e.target === $("#modal")) closeModal(); });
+const tip = $("#tip");
+const showTip = el => { const r = el.getBoundingClientRect(); tip.textContent = el.dataset.tip; tip.style.left = clamp(r.left + r.width / 2, 70, innerWidth - 70) + "px"; tip.style.top = r.top + "px"; tip.classList.add("on"); };
+document.addEventListener("mouseover", e => { const el = e.target.closest("[data-tip]"); el ? showTip(el) : tip.classList.remove("on"); });
+document.addEventListener("touchstart", e => { const el = e.target.closest("[data-tip]"); el ? showTip(el) : tip.classList.remove("on"); }, { passive: true });
+addEventListener("scroll", () => tip.classList.remove("on"), { passive: true });
+
+/* ===== install as app (PWA) ===== */
+let installEvt = null;
+const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+function updateInstallBtn() { const b = $("#install-btn"); if (!b) return; b.hidden = isStandalone() || !(installEvt || isIOS()); }
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; updateInstallBtn(); });
+window.addEventListener("appinstalled", () => { installEvt = null; updateInstallBtn(); toast("اپ نصب شد. از این به بعد از آیکون روی صفحه‌ی گوشی بازش کنید."); });
+async function installApp() {
+  if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch (e) {} installEvt = null; updateInstallBtn(); return; }
+  modal(`<h3>نصب روی آیفون</h3><ol class="how" style="padding:0">
+    <li><span class="n">۱</span><span>این صفحه را در <b>Safari</b> باز کنید، نه مرورگر دیگر.</span></li>
+    <li><span class="n">۲</span><span>دکمه‌ی <b>اشتراک‌گذاری</b> پایین صفحه را بزنید؛ مربعی با فلشی رو به بالا.</span></li>
+    <li><span class="n">۳</span><span>کمی پایین بروید و <b>Add to Home Screen</b> را بزنید، بعد <b>Add</b>.</span></li>
+    <li><span class="n">۴</span><span>از این به بعد اپ را از آیکون «سیر مطالعاتی» روی صفحه‌ی گوشی باز کنید.</span></li></ol>
+    <p class="small ink2">اپ نصب‌شده حافظه‌ی جدای خودش را دارد. اگر قبلاً در Safari چیزی ثبت کرده‌اید، اول از دفترچه پشتیبان بگیرید و بعد داخل اپ واردش کنید.</p>
+    <div class="modal-f"><button type="button" class="btn primary" data-act="close-modal">فهمیدم</button></div>`, "info");
+}
+document.addEventListener("click", e => { if (e.target.closest("#install-btn")) installApp(); });
+if ("serviceWorker" in navigator && HOSTED && location.protocol !== "file:") {
+  window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+}
+updateInstallBtn();
+
+/* ===== boot ===== */
+(async () => {
+  const h = location.hash.slice(1); if (VIEWS.some(v => v[0] === h)) S.view = h;
+  try { S.countries = await (await fetch("countries.json", { cache: "no-cache" })).json(); await loadCountry("england"); }
+  catch (e) { $("#view").innerHTML = `<div class="loading">کتابخانه باز نشد. صفحه را دوباره باز کنید.</div>`; return; }
+  render(); Store.init();
+})();
+})();
+</script>
+</body>
+</html>

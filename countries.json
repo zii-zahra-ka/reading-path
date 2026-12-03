@@ -1,0 +1,47 @@
+[
+ {
+  "id": "england",
+  "name_fa": "ادبیات انگلیس",
+  "status": "ready",
+  "file": "england.json",
+  "portraits": "portraits-england.json",
+  "glyph": "ا",
+  "color": "#7E2B36",
+  "blurb_fa": "بریتانیا و ایرلند، از عصر شکسپیر تا امروز"
+ },
+ {
+  "id": "russia",
+  "name_fa": "ادبیات روسیه",
+  "status": "soon",
+  "glyph": "ر",
+  "color": "#2D4A8A"
+ },
+ {
+  "id": "france",
+  "name_fa": "ادبیات فرانسه",
+  "status": "soon",
+  "glyph": "ف",
+  "color": "#1D6A74"
+ },
+ {
+  "id": "usa",
+  "name_fa": "ادبیات آمریکا",
+  "status": "soon",
+  "glyph": "آ",
+  "color": "#B8491F"
+ },
+ {
+  "id": "germany",
+  "name_fa": "ادبیات آلمانی‌زبان",
+  "status": "soon",
+  "glyph": "آ",
+  "color": "#3C5E4D"
+ },
+ {
+  "id": "latam",
+  "name_fa": "ادبیات آمریکای لاتین",
+  "status": "soon",
+  "glyph": "ل",
+  "color": "#9C6A12"
+ }
+]
