@@ -1,7 +1,7 @@
 /* سیر مطالعاتی: سرویس‌ورکر برای نصب و کار بدون اینترنت */
-const VERSION = "reading-path-v2";
+const VERSION = "reading-path-v3";
 const CORE = ["./", "index.html", "manifest.json", "countries.json", "england.json", "portraits-england.json",
-  "icon-192.png", "icon-512.png", "img/p0.jpg", "img/p1.jpg", "img/p2.jpg", "img/p3.jpg", "img/p4.jpg", "img/p5.jpg"];
+  "icon-192.png", "icon-512.png", "favicon-32.png", "favicon-64.png", "apple-touch-icon.png", "img/p0.jpg", "img/p1.jpg", "img/p2.jpg", "img/p3.jpg", "img/p4.jpg", "img/p5.jpg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
