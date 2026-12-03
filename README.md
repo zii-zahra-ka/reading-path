@@ -1,42 +1,42 @@
-# سیر مطالعاتی ادبیات انگلیس · Reading Path
+# Reading Path
 
-**🔗 https://zii-zahra-ka.github.io/reading-path/**
+**Live app: https://zii-zahra-ka.github.io/reading-path/**
 
-یک وب‌اپ شخصی و قابل نصب برای خواندن ادبیات بریتانیا و ایرلند، دوره به دوره و نویسنده به نویسنده، با ترجمه‌های فارسی.
+A personal, installable web app (PWA) for reading British and Irish literature period by period, from the age of Shakespeare to today, using Persian translations. The app's interface and content are in Persian.
 
-A personal, installable web app (PWA) for reading British and Irish literature period by period, in Persian translation.
+## Features
 
-## چه چیزهایی دارد
+- **Six periods**, from the English Renaissance to the present, each with a narrative overview, an explanation of the period's name and boundaries, key events in Britain, the world and Iran, a glossary and companion books.
+- **81 authors** with full biographies and **217 works**, each with notes on context, what to look for while reading, recommended Persian translations, adaptations and connections to other works.
+- **Personal reading plan:** pick 4–5 books per period and prioritise the reading order.
+- **Reading journal:** log reading sessions (time, place, pages), answer four reflection questions after each book, keep quotes and character lists, and see statistics and charts. Dates use the Persian (Solar Hijri) calendar.
+- **Installable and offline:** add it to your phone's home screen; it works without an internet connection after the first visit.
 
-- شش دوره، از رنسانس و عصر شکسپیر تا امروز، هر کدام با روایت «در این دوره چه گذشت؟» و توضیح نام و مرزهای دوره
-- ۸۱ نویسنده با زندگی‌نامه و ۲۱۷ اثر، با ترجمه‌های فارسی، ترجمه‌ی پیشنهادی و اقتباس‌ها
-- انتخاب کتاب‌های هر دوره و اولویت‌بندی ترتیب خواندن
-- دفترچه: ثبت جلسه‌های خواندن با زمان و مکان، چهار سؤال بعد از هر کتاب، نقل‌قول‌ها، آمار و نمودار، تقویم شمسی
-- نصب روی گوشی و کار بدون اینترنت
+## Install on a phone
 
-## نصب روی گوشی
+- **Android (Chrome):** open the site and tap the install button at the top of the page.
+- **iPhone (Safari):** tap Share → Add to Home Screen.
 
-- **اندروید (Chrome):** سایت را باز کنید و «⬇ نصب اپ» را بزنید.
-- **آیفون (Safari):** دکمه‌ی اشتراک‌گذاری ← Add to Home Screen.
+## Privacy
 
-یادداشت‌ها و انتخاب‌ها فقط روی همان دستگاه ذخیره می‌شوند (localStorage) و به هیچ سروری فرستاده نمی‌شوند. برای انتقال بین دستگاه‌ها از «دفترچه ← پشتیبان» استفاده کنید.
+Reading data (picks, notes, sessions) is stored only on the device, in the browser's local storage. Nothing is sent to a server. Use the backup feature in the journal to move data between devices.
 
-## ساختار فایل‌ها
+## Project structure
 
 | File | Purpose |
 |---|---|
-| `index.html` | The whole app (HTML, CSS, JS; no build step) |
+| `index.html` | The whole app: HTML, CSS and JavaScript, no build step |
 | `england.json` | Periods, authors, works and translations |
-| `portraits-england.json` | Author portraits (embedded) |
-| `countries.json` | Library list (more literatures planned) |
+| `portraits-england.json` | Author portraits, embedded as data URIs |
+| `countries.json` | List of literatures (more planned) |
 | `img/` | Period paintings |
-| `sw.js`, `manifest.json`, `icon-*.png` | PWA: offline cache and install |
+| `sw.js`, `manifest.json`, icons | PWA: offline cache and installation |
 
-To update the app after changing files, bump `VERSION` in `sw.js` so installed copies refresh.
+After changing any file, bump `VERSION` in `sw.js` so installed copies pick up the update.
 
-## Credits & license
+## Credits and license
 
 - Code: [MIT](LICENSE).
-- Images: from Wikimedia Commons under their own licenses (public domain, CC0, CC BY, CC BY-SA). See [CREDITS.md](CREDITS.md).
-- Fonts: [Vazirmatn](https://github.com/rastikerdar/vazirmatn), Markazi Text and Cormorant Garamond via Google Fonts (SIL Open Font License).
+- Images: Wikimedia Commons, under their own licenses (public domain, CC0, CC BY, CC BY-SA). See [CREDITS.md](CREDITS.md).
+- Fonts: Vazirmatn, Markazi Text and Cormorant Garamond via Google Fonts (SIL Open Font License).
 - Built with the help of Claude (Anthropic).

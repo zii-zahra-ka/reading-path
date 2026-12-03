@@ -1,19 +1,17 @@
-# Image credits / منابع تصویرها
+# Image credits
 
 All images come from Wikimedia Commons. Each keeps its own license, listed below; they are **not** covered by this repository's MIT license.
 
-همه‌ی تصویرها از ویکی‌مدیا کامنز آمده‌اند و هر کدام مجوز خودش را دارد.
-
 ## Period images
 
-| Period | Work | Artist | License | Source |
-|---|---|---|---|---|
-| رنسانس انگلیس و عصر شکسپیر | چشم‌انداز لندن در ۱۶۱۶: رود تیمز، پل لندن و در ساحل جنوبی (بنکساید) تماشاخانهٔ گلوب، محلهٔ تئاترهای عصر شکسپیر | Claes Jansz. Visscher | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_of_London_by_Claes_Van_Visscher,_1616.jpg) |
-| بازگشت سلطنت و قرن هجدهم | ازدواج به رسم روز: ۱. قرارداد ازدواج | William Hogarth | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Marriage_A-la-Mode_1_The_Marriage_Settlement.jpg) |
-| عصر رمانتیک | توفان برف: هانیبال و سپاهش در گذر از آلپ | J. M. W. Turner | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg) |
-| عصر ویکتوریا | ایستگاه راه‌آهن (ایستگاه پدینگتون لندن) | William Powell Frith | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:William_Powell_Frith_(1819-1909)_-_The_Railway_Station_-_THC0022_-_Royal_Holloway,_University_of_London.jpg) |
-| مدرنیسم و دو جنگ جهانی | ما داریم دنیای نویی می‌سازیم (منظرهٔ ویران‌شدهٔ جبههٔ غرب در جنگ جهانی اول) | Paul Nash | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Nash,_Paul_-_We_are_Making_a_New_World_-_Google_Art_Project.jpg) |
-| پس از ۱۹۴۵ تا امروز | ساخت‌وساز ساحل جنوبی لندن، آوریل ۱۹۵۱: تالار جشنوارهٔ سلطنتی در حال ساخت برای «جشنوارهٔ بریتانیا»؛ بازسازی کشور پس از جنگ | Ben Brooksbank | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Development_of_London%27s_South_Bank,_1951,_Royal_Festival_Hall_-_geograph.org.uk_-_4570983.jpg) |
+| Period | Work | Artist | Year | License | Source |
+|---|---|---|---|---|---|
+| Renaissance & the Age of Shakespeare | Panorama of London | Claes Van Visscher | 1616 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_of_London_by_Claes_Van_Visscher,_1616.jpg) |
+| Restoration & the 18th Century | Marriage A-la-Mode: 1, The Marriage Settlement | William Hogarth | c. 1743 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Marriage_A-la-Mode_1_The_Marriage_Settlement.jpg) |
+| The Romantic Era | Snow Storm: Hannibal and his Army Crossing the Alps | J. M. W. Turner | 1812 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg) |
+| The Victorian Era | The Railway Station | William Powell Frith | 1862 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:William_Powell_Frith_(1819-1909)_-_The_Railway_Station_-_THC0022_-_Royal_Holloway,_University_of_London.jpg) |
+| Modernism & the World Wars | We are Making a New World | Paul Nash | 1918 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Nash,_Paul_-_We_are_Making_a_New_World_-_Google_Art_Project.jpg) |
+| After 1945 | Development of London's South Bank, Royal Festival Hall | Ben Brooksbank | 1951 | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Development_of_London%27s_South_Bank,_1951,_Royal_Festival_Hall_-_geograph.org.uk_-_4570983.jpg) |
 
 ## Author portraits
 
